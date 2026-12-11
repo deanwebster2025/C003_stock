@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:57:45Z",
+  "updatedAt": "2026-12-11T05:49:58Z",
   "timezone": "America/New_York",
   "windowMonths": 3,
   "automation": {
@@ -10,57 +10,12 @@
   },
   "refresh": {
     "status": "partial",
-    "attemptedAt": "2026-12-10T02:57:45Z",
-    "successCount": 27,
+    "attemptedAt": "2026-12-11T05:49:58Z",
+    "successCount": 28,
     "sourceCount": 36,
     "calendarSourcesChecked": 5
   },
   "events": [
-    {
-      "title": "US consumer inflation · CPI",
-      "titleZh": "美国CPI消费者通胀",
-      "shortTitle": "CPI",
-      "shortTitleZh": "CPI通胀",
-      "category": "macro",
-      "impact": "high",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Growth stocks",
-        "Bonds",
-        "Consumer"
-      ],
-      "sectorsZh": [
-        "成长股",
-        "债券",
-        "消费"
-      ],
-      "summary": "A key inflation checkpoint that can reset expectations for interest rates.",
-      "summaryZh": "通胀的重要观察点，可能改变市场对未来利率的预期。",
-      "focus": "Core monthly inflation, shelter and services prices, and the gap versus the pre-release consensus.",
-      "focusZh": "核心通胀月率、住房与服务价格，以及实际数据与公布前共识的差距。",
-      "upside": "Lower-than-expected inflation with resilient demand can support valuations.",
-      "upsideZh": "通胀低于预期且需求保持韧性，可能支持估值。",
-      "downside": "A broad-based inflation surprise can push yields higher and pressure rate-sensitive shares.",
-      "downsideZh": "通胀全面高于预期，可能推高收益率并压制利率敏感股票。",
-      "id": "cpi-2026-10",
-      "date": "2026-11-10",
-      "source": "bls-cpi",
-      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "certainty": "confirmed",
-      "time": "08:30",
-      "timezone": "America/New_York",
-      "verifiedAt": "2026-11-27T21:13:18Z",
-      "verification": "review",
-      "origin": "automatic",
-      "lifecycle": "active",
-      "referencePeriod": "2026-10",
-      "notes": "Reference period: October 2026. The event date is the publication date.",
-      "notesZh": "统计期：2026-10。事件日期为公布日期。"
-    },
     {
       "id": "adsk-q3-fy2027",
       "title": "Autodesk FY2027 Q3 earnings call",
@@ -89,7 +44,7 @@
       "sourceUrl": "https://adsknews.autodesk.com/en/pressrelease/autodesk-extends-invitation-to-join-financial-results-conference-call-26/",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "lifecycle": "active"
     },
@@ -204,7 +159,7 @@
       "sourceUrl": "https://www.opec.org/pr-detail/620-1-november-2026.html",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "Europe/Vienna",
       "time": null,
@@ -237,7 +192,7 @@
       "sourceUrl": "https://www.nvidia.com/gtc/dc/faq/",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/New_York",
       "time": null,
@@ -272,7 +227,7 @@
       "sourceUrl": "https://news.alcoa.com/press-releases/press-release-details/2026/Alcoa-to-Participate-in-Citi-Basic-Materials-Conference/default.aspx",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "lifecycle": "active"
     },
@@ -390,7 +345,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -504,7 +459,7 @@
       "sourceUrl": "https://www.g20.utoronto.ca/summits/2026miami.html",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/New_York",
       "time": null,
@@ -580,7 +535,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -620,7 +575,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -660,7 +615,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -702,7 +657,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -736,7 +691,7 @@
       "sourceUrl": "https://www.govinfo.gov/content/pkg/HMAN-118/html/HMAN-118-pg113.htm",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/New_York",
       "time": null,
@@ -769,7 +724,7 @@
       "sourceUrl": "https://www.ces.tech/about-ces/about-ces/",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/Los_Angeles",
       "time": null,
@@ -846,8 +801,8 @@
       "source": "trade-deadline-2027",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22867.htm",
       "certainty": "confirmed",
-      "verification": "review",
-      "verifiedAt": "2026-12-08T23:30:28Z",
+      "verification": "verified",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/New_York",
       "time": null,
@@ -883,7 +838,7 @@
       "sourceUrl": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference",
       "certainty": "confirmed",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/Los_Angeles",
       "time": null,
@@ -970,7 +925,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1011,7 +966,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1053,7 +1008,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1095,7 +1050,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1138,7 +1093,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1266,7 +1221,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1308,7 +1263,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1430,7 +1385,7 @@
       "sourceUrl": "https://www.nvidia.com/gtc/",
       "certainty": "tentative",
       "verification": "verified",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "origin": "curated",
       "timezone": "America/Los_Angeles",
       "time": null,
@@ -1475,7 +1430,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1517,7 +1472,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1558,7 +1513,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1598,7 +1553,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1640,7 +1595,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1770,7 +1725,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1811,7 +1766,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1854,7 +1809,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -1894,7 +1849,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -1936,7 +1891,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2066,7 +2021,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2108,7 +2063,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2194,7 +2149,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2237,7 +2192,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -2322,7 +2277,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -2362,7 +2317,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2404,7 +2359,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2534,7 +2489,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -2575,7 +2530,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -2616,7 +2571,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2658,7 +2613,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2700,7 +2655,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2830,7 +2785,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2872,7 +2827,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -2958,7 +2913,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3044,7 +2999,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3086,7 +3041,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3128,7 +3083,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3259,7 +3214,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3299,7 +3254,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3341,7 +3296,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3383,7 +3338,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3512,7 +3467,7 @@
       "certainty": "tentative",
       "time": null,
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3554,7 +3509,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3596,7 +3551,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3727,7 +3682,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3767,7 +3722,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Asia/Tokyo",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3807,7 +3762,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3849,7 +3804,7 @@
       "certainty": "confirmed",
       "time": "08:30",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active",
@@ -3892,7 +3847,7 @@
       "certainty": "confirmed",
       "time": null,
       "timezone": "Europe/Berlin",
-      "verifiedAt": "2026-12-10T02:57:45Z",
+      "verifiedAt": "2026-12-11T05:49:58Z",
       "verification": "verified",
       "origin": "automatic",
       "lifecycle": "active"
@@ -3923,37 +3878,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "EU targets China and U.S. with robust new trade defense powers - The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkZUSTFBc3dqclZwQUtEbVpxWG5kVmFzQ3pUZjZhTXVuUFgySWFxNE9XVVNXOTViOGg4RzNxdmdLcWlPa1VTLXJVdGlXTUJvTDJnalRYX3ZQUGR1cEUtRTkzNVFhRTJ4a1pEbWV4QlczelMyNFRCb3JpZU8zN3VPTA?oc=5",
-          "publisher": "The Japan Times",
-          "publishedAt": "2026-12-10T01:51:00+00:00"
+          "title": "US and China signal trade easing ahead of summit as tensions persist - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDJfSk53aEZiQWlxVEFqdUx2TUdLbjlmeGdnbmhJRUlTQUFNRmZ3RkFDWnlDWmxBQ1VLZjlNWkFjaW0tdGYzRmdxVVVuLVNqMmJuSzUwNzFMY0J5MmVHVkdYNlZ5Mlo3azNhS3hNdG5fT0s2WlgzT2JkdFpYc0ZHU3N3N0xZbkYt0gGcAUFVX3lxTE8tbjRGVVItUDBZYWI5T1FKdU5VRFBMQUNqQWg4TktJeDdVbXNpOF9kT3VraGhOZWd1bUxSa3hIOUE5TWw0YmlCWm55S0VDUDNaeXJ4QzRnR3RWaElmQ3hUS0dJNW5xaTZObEU2bHE3bEVWYmhVLUozeTRpdWFuY3F5LUk2RXFLbk1hWElaT1FTVlhlRnFXRF9JYWszWg?oc=5",
+          "publisher": "Chosunbiz",
+          "publishedAt": "2026-12-11T04:32:00+00:00"
         },
         {
-          "title": "Nvidia's Secret Deal With China; How China Offset US Export Controls on Nvidia Chips - NTD News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdmb3ZEVDF5RGtnS1YwbzZWUEZLa0hJSEE5YkNEamN0d09Eb0xoWkp4aHVSNUNkX2NWdjdlb3ZfY20wOGFOSS10bGo0bHRocVp2V2hIbVlvbzV1MlFLOUk1bVAzZ3VwV3c5SFRUcnh4YnF0SG9HWDdOcWVteF9MQVBORkdXbmJHQmJDX1NHbkdGVWRwdVpZbGViY1V4dkk5NVBHWHMyYWU2WWNJTUtSdHVNeXRGSG5Qd3Bic0xZZUI?oc=5",
-          "publisher": "NTD News",
-          "publishedAt": "2026-12-10T01:09:04+00:00"
+          "title": "Trump Says US Will Extend China Trade Truce Ahead of Miami G20 Meeting with Xi - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ld2tEQWdCVnV3UnMwbDFIYlZPLVA0VmRZbXVKNElOdTN1c1VzUHppLXhKUVgtNERrOENvY3RwWThRNUN2aGFsdU8yRTJNMERmbURrbnZCSkxocGtPMFJzQ0lkTnd3NkVZbEhsMDlzZzAwSUJlV0E?oc=5",
+          "publisher": "BigGo Finance",
+          "publishedAt": "2026-12-11T02:05:00+00:00"
         },
         {
-          "title": "Ahead of G20, U.S. Congress Steps Up Pressure on China... \"U.S.-China Tensions Expected to Deepen Next Year\" - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pbm54V3YyREh4UVhSbEdjYnB3RC01R2VVOW95dTF5eGdOMU9oQVRfcFVxUkt6OERTc0ZOTzBWSHB2TWVKaVZ2Rmt0TWd3UTktNi1UeHJvYm9HQ2JHN2QtbzZMQno?oc=5",
-          "publisher": "아시아경제",
-          "publishedAt": "2026-12-09T16:29:00+00:00"
+          "title": "Balancing interests: Nvidia saga reshapes Europe’s US-China ties - DT Next",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWhWdlpDNVY3ZGlUYzBMV1JENnJRZl9OSWp3a21nOFVhTVdST1RMNmRKOUxTTlZhcEp0cWlXRlZKOGQxcXNaNURUc0RLVHRQdWpZN24tVDNtWFg0YURMN0Y2dEtrSEQ2Z2dBUWtub2pXWHBzS0tKT2x2bV9OSnd4RXAyblhidHhVbUthWG16a3V3OG_SAaABQVVfeXFMTWx4ZkpqcjJHdXQ5enJTTzlfYmlIVnlwMlZwb2FCQjkyMEJkRDBiRzhWYWw0WTJXUm5uejllRWROa1dfOVczeURKUl84dk5aXzZBUUY1SUI5NnNrcDNDVG5naG5WQ1dyNTg1cUhUVjRsaTJhN0oyTTJkbFR5aXpQdjRhcUlsRUh0MlFRSDdTMFhORHZfOEhHazB4U25HbUVRMQ?oc=5",
+          "publisher": "DT Next",
+          "publishedAt": "2026-12-11T01:53:57+00:00"
         },
         {
-          "title": "US-China tech rivalry: Europe in the crossfire? - Centre for European Reform (CER)",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xYi1ST2I2elVkeU15WFlpZ04wa0NRSk5VOVlOLTh2eW4zRFlnS3IwVEdUNnlHVVBxN0VTNWJrQmRSRVI5a05XY3NBdWRSbDJQN2poSm1nNGxTVUJrc3k2NklyM2M5NUFqRV9CSmJJZ2RYZTZK?oc=5",
-          "publisher": "Centre for European Reform (CER)",
-          "publishedAt": "2026-12-09T15:24:15+00:00"
+          "title": "Trump plans to extend US-China trade truce, but rare earth and chip disputes remain unresolved - 联合早报",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEF3Yjllekw2OXA0eWpJSzVwV3Y4YThka0Z0WWVXRDBQQ01QbC1pVUhuU0Y0QWk1ckVQUlU1b180NTFLWmd1Q1RIZ2dOWHJjT0p0MjhDM1ZIQWlwcmdUT3cwTjhUbGhJVE9zMDR6czQ5YW9lS2pCWlZwN2FpYkdfRTktN1FEWVpRcnh5cVE5czB3QjFVWm5ickgwd2lZa01PMTVoVlMzY2ZrT3RHR1l0cVJIMjhHNU1xOUg5N3lSOXcxYVFF?oc=5",
+          "publisher": "联合早报",
+          "publishedAt": "2026-12-11T01:42:19+00:00"
         },
         {
-          "title": "China's Imports Take Off While Export Growth Slows: ETFs in Focus - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGJOakJyWW05TDZuQWpjdldlcjF2Nm53cEJidEI5bGpvUW9VZzY4NDZYMVVMdGVoQUVtRjF0SUFJbjY4dkhNaEZKM0NMTE1CNHdMS2EyZlR6YjM0SlZVR2FkTUpDbUhaZ01td1E4VEhJRjkzN3hSUk1wbUR6dENWTlpPcHRqMnl1X3dCenBIUXp1b1B0cE1Gd0NnczBuSmhvMUg4NVRBZUVlZXBFbnFTWmpDSHBLYlk5Yk9yNQ?oc=5",
-          "publisher": "TradingView",
-          "publishedAt": "2026-12-09T13:06:00+00:00"
+          "title": "Trump Says US-China Trade Truce Expiring Next January 'Will Be Extended' - news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSDJSR2ZHbW53enNpMl9UWFJBeU00bTFqV2k5a2w5WnBKQ3hndDVWdDd2UDU5SjVoNmV4U3FIVUxoU1I1anZJc1EzaW5DdkduWEd5ZVRURWM2R2xaalhUVnNwYVRJamx6OXZkd253?oc=5",
+          "publisher": "news.sbs.co.kr",
+          "publishedAt": "2026-12-10T23:50:11+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -3981,37 +3936,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Samsung Electronics (KOSE:A005930) Is Spending $14.5 Billion On AI Data Center Cooling - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSUVyd2JENE5FMHk4OGZhd1RDNHhYZm45dkRjSVF3dHRFNUl4eXpvWV90QmxHOGQ2Nk1ka0VMSElzNHZreUJvUDNJYVNxUzAxWDgyZlMwU2V0VFVnUlVMd251Mlh2Zk9qanZEM3o5cElMTXhKTjdfWlRUVWhTRjE2NWhHdllhOU5zWWl5TVRqbUY4V3NpbGQ5YnZXT09JNHhzcVdLRjFTeGV3eFF2VTVSNW9rQVdpNkFUaG1CSm9ZbTVubVRZdlNZcURLdHY3cHJpZUVnT1J0MENiUdIB3wFBVV95cUxQelVKZjk3YUxDbWxpMWk1V3JSeE9XS18yS0FVeEV4d0RLemRPMXhPd2tWQzRfZnllaG8xUkxVeUVxbUZOUEFkb1VlWGhqVVlnMVR6cGZwbDJsV2dvS0Y2X2ZjNEp4R1ZXRVJLalF4VklYNnRza2J6MGRubFVDcU5oaldBcWdYQlJZTXBYaWd6S3Vva2k4UHk0cFdGRFlBN1h5TFRDR1oyUHF2TjVCdEkwWV9acncycjFheDJYOWt5ckp2c0lHUVNYZkZfSW9KejdqSV84NlI2QWlBNEpycmdV?oc=5",
-          "publisher": "Simply Wall St",
-          "publishedAt": "2026-12-10T00:15:32+00:00"
+          "title": "A “One-Year Payback on Data Centers” Beats a 20-Year Wireless Build, Says Craig Moffett. Bad News for Verizon - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNS2xfdXZGWWpDQVN5RjJxbWRDVVNFeDlFWHk5d1VGZlViem9oXzBmamc5YTZoNjBDcEZnZVF4MUlYQzZHZjdMN25RMzhZUzRxU1dyMm5uWXA1UXc4d2RjYmlnSjZRNE1hSldyRHVpQlJ0a2M0WGExYXJScmNxTG5wVnRTSFk1M2o3bmpkZHlES2xTdzctMF9iRHdHT0JqQmpMNDBzamU0X0ZjbFo1MENGb2t2NTN4bExPWU5ieENtcDRJTWJaNi0zTW5leUl5bzZWNWJXNkhuLVpjMXBmWHRQdkdnZmNydi1LZHprQ29SOGhCUzctTUFId3pPTXhfeXdEV3c?oc=5",
+          "publisher": "TIKR.com",
+          "publishedAt": "2026-12-11T02:26:00+00:00"
         },
         {
-          "title": "Making Sense Of The AI Sell-Off - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xUnBseFNyVTVSb3lOWmRiTzFGM1JyLUtNQkV4WVlSd2ExNmVZaWhjS20tWUVaMG4tbjZzaDVkWWJVamFrY05Ub1B4R0hLOFEwWDlKSGQ5T3MtcHgyd0REZTFZR1hVNGVTVXlURU1SZVpHMmFBSm1J?oc=5",
-          "publisher": "Seeking Alpha",
-          "publishedAt": "2026-12-09T16:00:00+00:00"
-        },
-        {
-          "title": "Taiwan's Delta Electronics Posts NT$71.959 Billion November Revenue, Second-Highest on Record, Holding Above NT$70 Billion for Second Straight Month - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOWdZei1CS08wZEViTnhfSVhWc2pFdUEySGRkNFNfeU1iM3l4ZXRja3Y2SU9zRGJ3TmF3dlJ4a0NIR0FRNzFCeXB2dGJxaWlfNi1hUkdaREJHaElhZVA0X2dUc2tuV2haOURRMHEyMEh4dEpJblE?oc=5",
+          "title": "Musk Warns AI Debt Crisis Is \"Already Here\" as Nscale Halt Triggers Selloff in Infrastructure Stocks - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iWmRWaDdhM0RvdDVITzgxajBRSTFCU3REOUxxNU52NElzWmdzNXFvaHh4dFJxSm5PaVUxcThRbTJPOVphTGpEbW1CSXdfY3hlQno0Umpmcm9OTFVpUU1WMzlCNzRfcHd5TW5qam0za2VvTkRNUUE?oc=5",
           "publisher": "BigGo Finance",
-          "publishedAt": "2026-12-09T09:26:00+00:00"
+          "publishedAt": "2026-12-11T01:36:00+00:00"
         },
         {
-          "title": "ASEAN internet platforms seen turning AI investments into long-term earnings growth - Maybank - TNGlobal",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDd1Y29CYm5JdzJWaHFuWTZRUVdzWlVPeHBUMTlSc1paZmFwSENiWWNNRmphekNSMjN2elg4MGlyUjZhb05TUC1UUWNWWGZ4bGVmcHpDLXVQQThuTHZTUkNvVm8zV2ZZRUZsekQzaC1IZ2dZWnZwN0JBcFo5Si1KMERwQ0Z1QkVhbzB0OUJKNWJCYmc1WS1QYmJEMUpLZjFYS3gtT3kxbF9yYzFnOEJPV21SaS1BTFktSmZQOGI5WEZkQ0JIY1E?oc=5",
-          "publisher": "TNGlobal",
-          "publishedAt": "2026-12-09T09:14:06+00:00"
+          "title": "The Dominoes Are Falling: AI's Financing Squeeze Goes Global - The Dark Side Of The Boom",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWwtWDNfbHFlZ2xsMmtIT1JJQ05pYVZOLW0wQTAtNkR0UF9abUk0c29BZWZHeTU2c19NUUNFUXEyb3JKVV92VnBIOWxsOW9GSGl3OWJkTzBNREptNmNNdzVvVFU3Y211ZUVnMGgzeGtpR3JLNXRmbHBUdFJmeExkcUJwVVpWMXBTLUE?oc=5",
+          "publisher": "The Dark Side Of The Boom",
+          "publishedAt": "2026-12-11T00:30:39+00:00"
         },
         {
-          "title": "Morgan Stanley's 2027 Outlook for U.S. Equity IT Hardware Stocks: AI Capital Expenditures and Enterprise IT Demand Are Key, with TD SYNNEX Named Top Pick - 富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjZvZUhVMXk1bEpfemJkYVMyLXJYWFNSOElCTklSeUptanRYLWwzeEVjZVJGWGF6RkdqcGdmZEMxZVdERC1hTFZnRFc5RlZsNzhxUWYtZWJzelh6RnhnRkUzZG41eThpVWczXzF6M0U4dEEwZHd5Q2NDSG5Ucm4wWmM4UWY1S0hPLTlwTWYwcUY2QVVZYWN4cWZIM2Fqczg?oc=5",
-          "publisher": "富途牛牛",
-          "publishedAt": "2026-12-09T08:55:56+00:00"
+          "title": "Nebius shares up 12% premarket on CoreWeave earnings boost - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUJpZVhPbF9uRFAyOENxV1NObTB1UDNBdE9QTTR2cF9HUW1kb3FTYmxDMUV5cFhXOEcyWmkycTJkWVZYQ2hHV0VpMDZ0blVuUjN4bkxwZi13VDlPUzJhTjMwN1BYTUlmUDlmbm5CNmpTdjFZXzdIU1lGOFRPWEd0Ymd6eWxwU1FzbHpNOEdsZ2FYb2dxY05QbHhtYzR1dTZXclZPNTFwRE9qY0ZqZElLZXBPUlRKNk9ZWWFFVF9VNA?oc=5",
+          "publisher": "scanx.trade",
+          "publishedAt": "2026-12-10T21:43:06+00:00"
+        },
+        {
+          "title": "Broadcom leans on VMware to pull AI workloads on premises - Channel Dive",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUVXM3ZxUzc5ZHZ0WG9mRFlkMXNkLWxxRmpVVE5PY0I4Slg2T3plWGxUNURaWDRudmtCMXE5dmt6N0VidU5Wd0JZNmloX3dONDJtcjVPNHFLbmFRb3ppcExCMEJwNHRZQTVpWlMtUEhmOEFFN19ockllakVod0xtUGVvY3YxZ3dqdzJ1NGtCQ1dJeWJnbEdCRFFQaUJmVkU?oc=5",
+          "publisher": "Channel Dive",
+          "publishedAt": "2026-12-10T21:33:12+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4038,37 +3993,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Trump’s Ukraine Energy Truce Won’t Fix Global Diesel Crunch: Bousso - EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnZGRWM0Yi1HUTl4dnBaVEpQYy1YQlY2SEViR3RwNE5qdjBoXzQ2RDBuX25CeFpqcXBSQk1TTjFZZFpxaXNnb2x2SjJSajZmZVU0SHpkSEJvdUdTSTROczAyTUVvcml6Uk9CZnBnc0pNLW5iajFLRnpraEt1ZUNFQzlYSUxwb0RiSlkyRFVleWw3VUFlZ0k1ZGVmMA?oc=5",
-          "publisher": "EnergyNow.com",
-          "publishedAt": "2026-12-09T13:37:01+00:00"
-        },
-        {
-          "title": "Oil prices edge lower as US inventories rise - سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRHJ2U0trQV9jdlZZbEg0VGhlNFRqazJydjd6NE94dnRUdWh5MXZUMnZyN01HaUIzODBvVEpUM012c1NFT1RYd3NHT0U?oc=5",
-          "publisher": "سانا",
-          "publishedAt": "2026-12-09T08:43:17+00:00"
-        },
-        {
-          "title": "Iran war live: 13 people injured after Houthi attack on Riyadh’s Kingdom Tower - Arabian Business",
+          "title": "Iran war live: Israel PM Netanyahu ousted as Gadi Eisenkot takes power - Arabian Business",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
           "publisher": "Arabian Business",
-          "publishedAt": "2026-12-09T07:49:02+00:00"
+          "publishedAt": "2026-12-10T22:28:06+00:00"
         },
         {
-          "title": "Iran Offers Proposal Allowing Ships to Exit Oman Side of Hormuz Free of Attack, Source Says - EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkpiNms4aU92MG1WdER5UV9xVVNNUmRmN0dfVk1xQk5CeXlJTHIzZzQ1S2pfczBfZDRkT0kyOFVWWmk2MEtNb1B1ZzlGN3cyam80ejNpRURkU2hxSjhNTHg2bE15bktiNmsybkFWUzlQU0wzQU5pck9NdWlQVWMzMXpPWDI5akJWZHRmbkdHakt2V1p3aTFWcl9nSkpCRVlmRV9nZXFCaGdBZXRWb3dKQTFEQnU5YlhIWThwV1B3?oc=5",
-          "publisher": "EnergyNow.com",
-          "publishedAt": "2026-12-09T00:08:49+00:00"
+          "title": "Tanker Attacks Disrupt Hormuz Oil Transfers and Exports - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RUlBqbmp5YW9IX2ZRd3FuTVhkYVIyMzZja2pRTDE1bEhEblBnaDJXMTQzVVZ1TVZRdW9KTWNuTHBZbmZDU3NNZmk4ZElrRGZMOFM5aW5UNVZtcXpCSlA2bGhiYVFVZWtmdTA0UXpWbkU?oc=5",
+          "publisher": "Demokratis.co.id",
+          "publishedAt": "2026-12-10T17:37:00+00:00"
         },
         {
-          "title": "How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies - EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
+          "title": "Oil Prices Remain Steady as Rising Global Supply Weighs on Market Outlook - https://newsalert.com.pk/",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rdnlkYXFISkktVlN5Z2dLSDMzQ2RETDI3YkozT3BLcXlRMUhFb3ZKMExwYkNHYUR0elJwX3h5bzFVek9XZ2hURGlXb1JxSUdtRzQ1ZEdRYnJESzl5RWcxSUFvbGhLMEcwTkp3bkh2eGlPQlZUb3p4V0JFZVV6QQ?oc=5",
+          "publisher": "https://newsalert.com.pk/",
+          "publishedAt": "2026-12-10T07:33:06+00:00"
+        },
+        {
+          "title": "Two tankers caught fire during the transfer of oil east of the Strait of Hormuz. - open.kg",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1RiSDVCRG50Zy1FNDJMd21mMG9ENzN2clNtY1UwUjFma3dIVHEtUThzXzRsOTZYOVMtbGJoWGhwUTgtcnp3Tk9OUXh2Q1pIdFNRVHRCN0F4RHNacWh5alRsVGt0QTZrNGFMaldGS1FPSFdBWEpCUUZBdlZiRDZvU1hpdWhvU19mSlRSU2M2ZFp4aUVsT1FUQlRjOXJETS1SbzFYQXk4M0VBZTZ1UjM5OXQxajcwd1B0dmtz?oc=5",
+          "publisher": "open.kg",
+          "publishedAt": "2026-12-10T03:46:16+00:00"
+        },
+        {
+          "title": "Oil Prices Fall as Market Awaits Possible US-Iran Ceasefire Deal - EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEVnaUlYUGlwMGMtcWxhRTBKbldraTNsbWVQelRyWm9NcWNEcERZSnpkcHh3ZHJldjlPR25aLUkyejZSQVBPbkZIcW1kTlRnOUVqbTBwSE5WYVRvUHpicjMwdXp6VGt0N3BLOUJNSXU5MGZFR3M5bnNtdDh6U1JZUHdZNjRmVUc0WWZjdzlJYlZsZmdCd0FSUkxjcw?oc=5",
           "publisher": "EnergyNow.com",
-          "publishedAt": "2026-12-09T00:07:16+00:00"
+          "publishedAt": "2026-12-10T03:17:24+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4095,37 +4050,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Republicans are on divergent paths as they try to avoid another government shutdown - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUNuZFdBaTd6dzRhNlRjVmF0WWZaSEM5dUdib0lDblN6cVpncjRPMXhCRXd5Q3d1T1BCVEU3QzVtS2VGWFp3dlZFM283TTFrYmhjNHVlNW5OSlh4SExEVFNKNHVrU1g1Qjc1TGt1YTFEblA3OXg0SzZSTlVFYkZIRTU1QUNTV3hL?oc=5",
-          "publisher": "NPR",
-          "publishedAt": "2026-12-10T01:44:31+00:00"
+          "title": "U.S. Budget Dispute: Is a Shutdown Inevitable? - blue News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmRONlBJQWdvOEhURWxMRDNWOUpMbEpiRzY3TTdQTjcwX2hoVk9XMGt6alhmem1FZjBfWEpUZS1ZaE9wVWNkbGpkSW5sdTlOOVMtbjZyMWhJbGlQUkpuRjdERU5raEZid3EzZmRDaWMwblNnWktxalp3SEFOR1AtMExuSUMyQURSUG43Rmo5RUNPNVFLS2NBbzE4UE5KenJHTVE?oc=5",
+          "publisher": "blue News",
+          "publishedAt": "2026-12-11T05:30:08+00:00"
         },
         {
-          "title": "The House passes a short-term government funding bill to avoid a looming shutdown - Federal News Network",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeTV6QzhLd0o1OUlablk1Tk5jdVRVMU51czJfN2J3QzBqblRJS0c1ajF2NklVU0NIaFpta24tYWNKeVhKdmRidXpmQXFIS1p2NGlrVEJMbUJ4czg3dUR2QkVnZnJud0JRU2ZGaWEyYUpPV0Z4NXpzRDBEcjhrS3lPSks5TWt6MUxBYVhsS0QzYS1pWkFHblBmRHJmdTc0ZUV5UVNNcEtVSkJJNl9jTVhzX1lLUjd3VFF1RW1aM1g1V2xQai05djBkaTRB?oc=5",
+          "title": "Will the US government shut down? Here’s what to know - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjhQRUhjSFFKR283Mlg4WDIyWVdzR2lWMlBVQjZhZHRBa2xlZlpGSkdMUVE4MUlyenJTWllfdUU1V0NyVklkX3hnV3EwVVA4SkxPRHR0dlNKVTV5X09sWk11V25faEVIXzNEb0RfdFhmSUFYVWVlTFpkc0ZJTGMxYUkxbzlzWGZ4b25DeFE4QzFFY0pVSHNDYdIBngFBVV95cUxPNmFGb2JOR005dkt4MnJVZ2E1WXZ1ZXhaVG5pbE9mN3liNDRGR2ZydU5ZdGl1bzJCUEVKMGZpeklKME5pTG1lTWdwZVVySUNvLUxDWlZJczBwTDFOaXUtamRfZDFmVU9TbXdlRkdma0pMaUtTMXpWenZ0dTl6LWQ4NGYtb1BLbWJhV1JzV0NuWV9aTEJuRWIwYnh1MXFSQQ?oc=5",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-11T04:30:00+00:00"
+        },
+        {
+          "title": "U.S. Budget Talks Deadlocked, Shutdown Could Affect Ukraine Aid and U.S. Troops Stationed Overseas - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xbmsyd3RUZHI0RG5uU3B0cDFxcDU1clkwalRJeEI1ellGYjZLYmRsUUpKY0plX3l6WUxFajlnejcydnlhTWItZFZVeFRCM2hSYlE?oc=5",
+          "publisher": "뉴스1",
+          "publishedAt": "2026-12-11T02:39:23+00:00"
+        },
+        {
+          "title": "Trump’s FY 2027 Budget Sparks a Fierce Congressional Standoff - teleSUR English",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Hek0yN2l5cHRaX2NOV0ZMNEhMQy10YWhJWFFIR1RzS3lGcDE3bjVla3ZuMi1Ga1RjX1RhUFFYa0ZtR0gzckpIZWh1aWdsTl95b3ItQzBZMVFsMG8zU2FIUExzdHJXa0FVQVcyYTdkSVZ4YTJNc3I0?oc=5",
+          "publisher": "teleSUR English",
+          "publishedAt": "2026-12-11T00:08:07+00:00"
+        },
+        {
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline - Federal News Network",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHloT2FrS29zNTJmX0Eyb0pmQTVGWGRnN1V0eXNXV1JZZmY1cndwTmpXaHprSWp1el82YTlmSlhPMG41dVp6cU9acFJlM200WTZOd0hzOWZZcjJ4UThyOUUxM0lWMTJQOGcybnVtOWVrdVo3eTBTSC01ZEd1S0ZSb1FzR0YxamcxR1dOYUNoSGNydm9XQzFtb2p0ZF9malp4a2pKekV4ZjNhLWJFUVR0UTllNUtKbTh6R2s1WnhJdGxscTA?oc=5",
           "publisher": "Federal News Network",
-          "publishedAt": "2026-12-10T01:07:44+00:00"
-        },
-        {
-          "title": "US House votes to avert shutdown as Senate fails to advance its own package - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
-          "publisher": "Reuters",
-          "publishedAt": "2026-12-10T00:11:39+00:00"
-        },
-        {
-          "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5",
-          "publisher": "The Hill",
-          "publishedAt": "2026-12-09T23:58:00+00:00"
-        },
-        {
-          "title": "The US passes a budget bill, opening up the prospect of avoiding a government shutdown. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVMxVGZPNmlVamhiTmJPSHJzZUI1bHFnaHpXajl1NUoyWGtZNm1janMzUWdZdU9DR2RsenpyNXNPZEU2aE5rNGIxLUtOWno1QmI5by0wQ25xVTU3a3VpRkpIeUx0QktvWkJXOHRrbjlacDZaa005RHBkejhMVEVwZ2NFelYzdURSUlZ0eXdELVdCSUZhMnRBUWJMbFV2WEU?oc=5",
-          "publisher": "Vietnam.vn",
-          "publishedAt": "2026-12-09T23:40:13+00:00"
+          "publishedAt": "2026-12-10T23:44:24+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4152,37 +4107,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-          "publisher": "Reuters",
-          "publishedAt": "2026-12-10T02:27:33+00:00"
+          "title": "Gold prices head for weekly loss as firm dollar, Fed tightening outlook weigh - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVhsa1RHZDVtdEs1bG5RNGFXREozQnVxTmRCUVUxUncyYkcwVDZHMC0tQi1HWE1kaXVWdDRIQVdwTTFueW5EMTloa2RvSTZBOXBEMmhkcjV4UGxHa2FrUnZHTlE1YWJLSjVrcUJoTXBKUDZ1cU1qQzFNV2gzVU9QTXA5UVducThpalZXempXZjliSkwwOGdEYmpqUXFQYkl5NGtSemNndVBiVUxYMEg4WXFTRi1yem1GRmgzNUFCZFo3RHdoOUc2T2k1TQ?oc=5",
+          "publisher": "Investing.com",
+          "publishedAt": "2026-12-11T02:37:43+00:00"
         },
         {
-          "title": "US Fed raises rates on stronger outlook; Trump says it's trying to kill economy - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTW1VX0dpdzJfY2FjUlNDaGFzWklVcmlDRDF3enVsY1RJV28yTGVCQzB5OXhJb09YZk5ROXRCZUpxcG5NZXkzZ1M4ZmU5UkJ3bWlnNTBSWnRjOXRpR0dLN0JuSzFNcDdTVjRIZjViLUZucC1Wd1ZBSEZvbWNydnpPcmpQVDJaWVU0eHdGSExDeUJyaUNDU09JbVpBZTM1NnJwWFZEa2lTS21KbkN3Z3hxR2E2Y2YwM0ZmVFUwT0FsQmsxb215Q3gyc3NlaGZQMGxIX1RGR1A5RdIB3AFBVV95cUxPYy0taW1yN2dkYXY3QUxJVk9CZ0JfZ1hFdU5CYmdFTWc1MGdOdWkzOThoeko0d19kSl90cEVqMV80c2cxTUJrcmFPNXlYQ0tFaTBfVHlNWktXTVBYWnBWZ3pwMTRxMndNcHlLMDVtM0NyZXhFMmZDX1hyamlyT1c3UTBmdEJvazE1ODRXWWhaSlZQYkN6RFJ6eFVXMlpxcHl2RnF6M05wdlFaN0JaMWxOeTY4U0hlR3MzVEsxWFp1MVpzMzRqUEk4SGdIaE4tQllwRk12STE5bjBGN1VE?oc=5",
-          "publisher": "India Today",
-          "publishedAt": "2026-12-10T02:17:56+00:00"
+          "title": "Fed Raises Interest Rates, Signals Further Hikes in 2027 - Hardware Retailing",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFFmOTV5VTViWFBPdXpVUEZNM3QtUDMzSWIzRDFyUWFPWHFYRmVGQlJwREpYV20zSFNwM0tva2lqdVgxc1N5YU4ycWhoeXN6SDZCa1NtbDhNa3hOc242dGdNRFBhSjdWMFdHOG5aYXVyMjRNR1ZYaXJmVzNaSFc1Yi1rMGowSWN2ZVMwd1Bmdw?oc=5",
+          "publisher": "Hardware Retailing",
+          "publishedAt": "2026-12-10T23:03:45+00:00"
         },
         {
-          "title": "Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5",
-          "publisher": "NDTV",
-          "publishedAt": "2026-12-10T01:37:03+00:00"
+          "title": "Fed Rate Outlook 2027: US Inflation and January Decision - www.equiti.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1lsOGNvbDRpcVZmaDhmc3dJQm5ZcjVGZ3l5YkFydXJUZHBCRml1R1ZmN0FCMXZkcEl1cFFVTGMwcTJTa0ctaVA5TUNGOHktWUFOdzFOUWdSY0diQVVsMUlja2F1SGRKZWUtUmxBSFdkSFRLOXFxZUxjSFhkSk5TT3FmUGh3MFNiT28wa0c4WlhXOUljWWFEajQtR0Fkcm41?oc=5",
+          "publisher": "www.equiti.com",
+          "publishedAt": "2026-12-10T21:34:57+00:00"
         },
         {
-          "title": "STI, Asian markets rise as traders digest Fed rate outlook - The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUExDMk5Ea080V3lScnF1NkJib0toNGpoTGl0ZHVXRVZWSTRfQXc2VzlZNUZEVm41QVlsc1h5Q3B5LUdRVWpHVGVaTE52NTZEZzlXaTljdFNGbG0tV296blAwVms4S3kyX0k4Q0M3VkhBQTR5WjFPUXF0SWc2N19oMVRUQTBOUC1wUWJ2eVE1T1FSNHhrRkxqSG5zN2UyMDFKQ0Z1NlRFYzU?oc=5",
-          "publisher": "The Business Times",
-          "publishedAt": "2026-12-10T01:29:00+00:00"
+          "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
+          "publisher": "Bloomberg.com",
+          "publishedAt": "2026-12-10T21:10:22+00:00"
         },
         {
-          "title": "Fed raises rates, signals more hikes as Warsh warns inflation remains high - KLSE Screener",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkg0QXpMcHEtZFQ0S2s2M2ZNM3d5Q091ZDM4VmNVQXBqaVNEU0d5R1dMSVhUVjhiSFh4bG11LXk3d05TamE3Z0JhUDlJYmtCWmE2WEZjVjlMbHFXQVNGVF8tV0I3dGs3WkRuWGJOc1dNWmxoOUJ3SzhtSVZUMnU4Q2NFWUNya1NOakFZNmZqTG9oeEt1V3VsWUpWNlBzU2RVeTFPWTBEbVUxajd5dThYSnNONWVGRUNYNjVjbC1mcmM?oc=5",
-          "publisher": "KLSE Screener",
-          "publishedAt": "2026-12-10T00:24:36+00:00"
+          "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzV2Z2NWWTBXR1d0b25Vb1lXWEJsRHdXZ3l2NVJRLUo4MU0wblI1aVB4VHpONU5xb083NVotUXh6eHpKSW5xWWJ0ek56cmV5bG5fMFR6OG4xakFJOWo3Sm5iaUxwSGVzLXcyS1U1bzd3azJrdVJZdjFpR3lVcnFrNlR1T1YtS0hrd0twR0tlWk0?oc=5",
+          "publisher": "Yahoo Finance",
+          "publishedAt": "2026-12-10T19:52:40+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4209,37 +4164,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Could Debt Issues At U.S. Tech Giants Trigger A Financial Crisis? – Analysis - Eurasia Review",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTFEOTZReXdjYl9YQ05XVnNmRHp4U0dEZVp4TWhYWjU1ODNvTDBEaGxWNEJMMXNIblVmVTNTSHIzWHRSY1AzY3FHQkdTY2RyTUxqcmhpcjd1anBTdG1SMFo5d0JIVkVhU25hZzJvUUp4bzFDd25aS2N3cUFOUjRubUtoc3hjdnFRa216RFRTTWtvOVFmeVg2cTlocmdhdUlJelZmTmVBM09ad0ZLX0JlNnl3?oc=5",
-          "publisher": "Eurasia Review",
-          "publishedAt": "2026-12-10T02:03:50+00:00"
+          "title": "Blackstone Inc Stock (BX) Moved Down by 3.53% on Dec 10: Facts Behind the Movement - TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUxSSXlRajhzaUVoa0NycGtJMnV3bHA1QU9pYkVXTEp4MUFKOUZUSTIydFdYdGZNVUFoZEZtbVVyVDZ3ZnlSM0tldXZwOHY3X1N6RjVMal9tc3hKRC1wTmcwTXd3WkJIN1FJWGJsYmRudjNjV085eXpUSENQNW5tTzVmWEg3U0Rr?oc=5",
+          "publisher": "TradingKey",
+          "publishedAt": "2026-12-10T15:15:19+00:00"
+        },
+        {
+          "title": "The U.S. \"junk\" bond market has split. What should investors do? - Oninvest",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTMyN3lBT2tRQ0t2ODBkeVExRkxwRFhzVFdhb3hFeWhHYk1JNkZHWGJNU0NVYWlKZ200Ymh1TnBZcUNhVVk2RDFJcTlwYTB4dk5fdDMyNkFmdGR5bE5qR1IxNlZOdnhiRlB2ajBkRDBZQmJMazlFNVVDLU91Y3UzcHZ6Ty1RTzZ0NTZmamM2blBHd3daUXc?oc=5",
+          "publisher": "Oninvest",
+          "publishedAt": "2026-12-10T15:13:11+00:00"
+        },
+        {
+          "title": "US Fed raises interest rates, adding pressure on Argentina’s markets - Buenos Aires Herald",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUNtUVplOEF6UmJ1TUthaFlTZkhKZWp5XzZ1RGtBWWIybFpmYnVtTGlXVllKeGlRUGlFT1dfYUtCMTdtWGV6VVhKdUM3a0N4QmVSOFR6eERSUnIyTWNIWTUxUXdFbUVkTzVxZkNNNksyNXZEMXJrdldmcWtJMHVOTzFsTTZ3UEtSRFZGTE5sTzJqTVBnTFl0YlExQURockZNcTYwSEpnbGROUQ?oc=5",
+          "publisher": "Buenos Aires Herald",
+          "publishedAt": "2026-12-10T14:35:08+00:00"
         },
         {
           "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop - Forbes",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
           "publisher": "Forbes",
-          "publishedAt": "2026-12-09T22:03:00+00:00"
+          "publishedAt": "2026-12-10T12:54:00+00:00"
         },
         {
-          "title": "Global Debt Hits Record $372 Trillion as Governments and AI Firms Compete for Capital - Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFZDU3ZBS0NLcG84V1FxcnotRUEwOXlpemNUNHY4aW5nbWVSV0RWMEEwWkY0c0h2LWdnWERQVkx5OThYSU9qREZlaWM2ZHB0NHNveGhaYkRSNHpjcS1fZTJ5bHpoYWFqdjAwSkx1OHFLNzBsNkxob3ZMcnZxY2JiX3lHdlNFRUtBVlhRVFFR?oc=5",
-          "publisher": "Latin Times",
-          "publishedAt": "2026-12-09T16:51:55+00:00"
-        },
-        {
-          "title": "How the Fed rate hike can affect mortgages and affordable lenders to help you save - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USklFRlIzWVZ1b09pZkZFcExQMEZ4UmEwZjYwODYtQkJYanlFMF8tTWNxSjIwVGktSlVVYmtZRWJwWGJyOWxrU3V4Wi1tYTh4OFZ0bUNQcHJZb2xzNHZsdmZBbk4zUmlPTGZFcnQ5NDMtWnozZWfSAXtBVV95cUxNbTI0NWRzWHo1ZmQzR2lHUlltOGdYYURjbjRaSmIxWEFuUEtDYzlhVEVkRER3NmRiY0F6dXE4aWVvNjJxanVLakF2WDhxaC1aak5aV05UZDhEUEtZTkY3UnNjMk9IY012d0lDbER0NUxXRmNVdHlFTUo0WUU?oc=5",
-          "publisher": "CNBC",
-          "publishedAt": "2026-12-09T11:16:26+00:00"
-        },
-        {
-          "title": "World debt hits record $372 trillion amid AI spending boom - NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSXNXb0dXSXhScERGSXBUeGY2TjRvcUVkXzdzdDB6TDREbXppb2RFRzhlQ09BVFJiclkxVVRGdjR4YndJS3ladkNNdnpqbTNyU0E4MHMzSXZIeUFOUThkbldyYkJ6TkZWOFNWVm43SXUzT25VYlZ3dFR0Q19pQ3A3a2NPaFctbFd6NXlNRU8yNnFDbHM4bnFjXzdFQlpwMTczbzVGVnF1dEx0Zw?oc=5",
-          "publisher": "NewsBytes",
-          "publishedAt": "2026-12-09T07:56:47+00:00"
+          "title": "Barclays 2027 outlook: 3.2% growth and AI risks | CEO Magazine Poland - CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yYWdvLVowRFJ0ajhYSzhEX295YzE0MVZWV2VwVDh2alpLcEtkNll5UG92VFVhUlBuWFNMYXg5VmExXzJqc3NoTzhpZEhLbGNIT2dDNkc5WTRjQzlPNVlzLWhNTkczQkM2YkpNUzRnbnJZaU9WZEtEc3ZB?oc=5",
+          "publisher": "CEO Magazyn",
+          "publishedAt": "2026-12-10T11:00:13+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4266,37 +4221,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
+          "title": "Europe seeks a place at the Russia-Ukraine peace negotiating table. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzYzcGhfTUFkLVFJa3FLRlZlM1Z1U0xfYjJBcUpKbnVBaE5qdVpUSTJWU1BJRkk0SE80QkNfZkV4ZndhODFiaFZJeWphOXZ3MVpYS2xsQV92LXJKLWJNRU5GZXJCbEFoLXR4NUcta0ZXdmYxVXJZVjRIc3VOS0lvdUNaUm9QeFF2WnY5d29B?oc=5",
+          "publisher": "Vietnam.vn",
+          "publishedAt": "2026-12-10T17:45:45+00:00"
+        },
+        {
+          "title": "Putin Defends War Goals as Ukraine Peace Talks Face New Obstacles - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FM0oxMHFtU0NfTTF1NGZSU0FEaF9YZnQxd3llaTlsZ2dEUVJOZHdzOEtmbHFuejRvNHVYVEhwNjJwb0JLdnNja0J1VzhIb0ZQYzR5WWlGQ3Nodm9sT25FY0xaa3VPUzJMSEoxVmhFRlk?oc=5",
+          "publisher": "Demokratis.co.id",
+          "publishedAt": "2026-12-10T14:03:17+00:00"
+        },
+        {
+          "title": "Kallas announces that the EU expects to agree on Monday new sanctions for Russian hybrid attacks - Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYjN0ZVBFbHpyOU54S0Z3Smg3LXJ4SnR3eTNqTFJ0NTNLZTZVLWdsRmMtRGhkN2dJbzZicXpHanVOb191U29tQlFKdVJzNUVjM3EyQ0hRRUNhSldRQkZzbFVPbnBFR1pTUEZSb2tVRlFlZ2FyVnhBLW1kbm1hOXZXSFcyeEMxUnNENnFaenYtY1FqVFFOWDJqSV9mSTZ3RF9DSWkzN3JQOUNqUDh0UExqcGxGcWNfRDQyN3lad0N0VV9oc3VIbVBwR19GbmlaTE83aG1pMGt30gHbAUFVX3lxTE1hNkFqTkhhU3djLTBFbTNwOGlxZFJ4Szc2akV2UEdiY21hTS1ybTRyVGFXLXF5YTNUMVlJYTJqTnVlNU1Fc2NncVpPcTJfdTdhT3pySVpqbVJ4NGU2RlRXWXR0UkFjdTlfdFBDenNVSk9vRWJ6RWZ1QW1JZV9GNE1VYS1pLWVTM0h0MGdvRWJUYzR5cjZhTDc2SG5QT2dKRmROaWgxVThXMW40NWFmTjJTNVhOT1VjVTFTQ3NaelJMQ0JfWUtGbGpMQ2ZKel9wZmxLaVBmMUtxZ1ZWdw?oc=5",
+          "publisher": "Demócrata",
+          "publishedAt": "2026-12-10T12:10:47+00:00"
+        },
+        {
           "title": "No, Of Course Not: Zelenskyy Says Trump Administration Doesnt Want Ukraine To Win War - ABP Live English",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlhfLS1GdjJwRW15TC1lRUNiY2VKcHc5bFYxdS1rRnI1Y0ttZmtXMnVtYW9fUzRMUS1CX2NPNGl2X1VUczZwaGlXZDRNNlhIdlFpM2J1SW0tdG93aE1TdFZ2UENMcksyRk5TenBVY2loWTRic3VpenNYUnBJVzZHWF8zNy1UNnBCdVhINjdKLThtOTgwaXZCMktfNDg5ZlhGWTQzdFhJQWFEa01lRVNJSzZNZzVHTkFDd0ZuSXVTajk0eUlYSlk40gHMAUFVX3lxTE1lV2ZIZVlJTEFKWFhFMHBiMGlfcGZhdWtqRkNZdVcwRVZNRTJNNzdoSEJ2NWk4SDBBNllHUUJWeWo5b3hJVjNRZ0RnNHhUY3NqZzJ0NHBsb0NyaVVXUnAxZVBFa19fYWZlRkNac01UY0ZQV3YzcWRGZGJRWFc5YTZ0WkNEUXdjRUgweFBzcFNCSTd2dlRTTUtzdDFkQndQUHFhWEQtMHBNdkF2SEpxaHFFOTc1M252MHRyenBIcEF6SFR4d1RNX0l5cTNxTA?oc=5",
           "publisher": "ABP Live English",
           "publishedAt": "2026-12-09T16:43:20+00:00"
         },
         {
-          "title": "Europe Is Prepared to Ease Sanctions on Russia - Israel Defense",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQWW5Jai1aVW00ckJGbXhEVXZ1OEt5b1hQWjRkRHFFdHNvaGFPbGR0LVFiRW8wb25Cd3h5aDFxeVN5UGVOd1ZvVXA5YkxSVFpIdTFUekRpZFk?oc=5",
-          "publisher": "Israel Defense",
-          "publishedAt": "2026-12-09T14:01:18+00:00"
-        },
-        {
-          "title": "Politico: EU Developing Mechanism for Instant Reinstatement of Sanctions if Russia Breaks the Peace - uatv.ua",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjdkM0ZDY2hkU3V5X3NYZWVXMXB0S2E0ZXBUQnc2V29YejdFVGVtWWRJNW5ZWWlUa1ZpS3RCNDZtMFV6Ylg2b2xpZGtlcWZHRTR3Vm9mRkRaWm4tTXlRdk9wdVJWN3BCanZSWFltbG9HUk9oQk5PSDRKaGlEX1JFSUFDaWVmd3huLXZhU0RtOHJ0Wm9qN2NidWJldHZKUVNvX1VJc1F0QUdXNkpjdnhNNVpRN1BmTW9icWc?oc=5",
-          "publisher": "uatv.ua",
-          "publishedAt": "2026-12-08T12:22:00+00:00"
-        },
-        {
-          "title": "Peace talks on Ukraine in Minsk in spring 2027? Chances are not zero, Tsyhankou believes - Belsat",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlk0ZWtOdXRhMnVtc1JPZDhNUUtOQkhVeTRUdzNhZXg0Q2RrdXVyUm9sZVFyLUNSNUs2NmYwcS0xb2hHZVFjTnFCYS1OV0w0V1lNankyc1ZmUnYxcXhoY25qN25pUHR1SEdNNm5rbGZ1RVN4emo4YlpSUGhHdkFFb0g3REoxeWN1XzNFck1jckUyMDlTVDdUQzBFY3k2YTdwUXQwMFh5MXNjcjkwRDBnWDlGWHV6bTQ?oc=5",
-          "publisher": "Belsat",
-          "publishedAt": "2026-12-08T10:10:00+00:00"
-        },
-        {
-          "title": "The EU has responded to the possibility of easing sanctions against Russia - UA.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkRzSnRzRk42MERCVlE2WV9zekxNV0ZVcV9vS2V3clhYWWhWWnlJaW9rSlRzRjUxSXBiSWpHYXNqQV94a2NTbmVZMzZOVWxUR3FxemtGVHNuZFNsVm50SFNCSDJ3NWFrbUNBNk9rUld6WThycUpsLWVhSE54SXdMVzh6WGRKdm9OQlNXM3o1NEtzX1RENVE?oc=5",
-          "publisher": "UA.NEWS",
-          "publishedAt": "2026-12-08T05:59:13+00:00"
+          "title": "EU leaders hand Ukraine peace talks to France, Germany, UK, Italy, Poland plus Brussels – instead of a single envoy - EUobserver",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMW02SG9teUFnTVNhZ202SktOdjN3UWd6NDNHZmc4X3phVUI3YjhsaWYzUl9ZcDZhVG9KMG13bVE1NnlYT21NVndoejBoZG8zbGVRVktOUGpGdkozTjJPX2tEYVVhdlhvNFhMT1EtX2JEd2pZejduZDBpdHR4SlpzWFhrNk1ocjRhSWJwdXQ3Yzhzd0hKRmJHM1Q2SlNId1Y2WjNSU2lsdVZyTGRqbXVWV1FhQjBRNWxydDlCOU00Q2hiSzFGWnRDX3g1QnRyakhuU3NWcFdzbGpzX0lxWDNZcVk2a2lzc2ZnMW9DYVVUa1VSY296U3lZS2Vlb0o0UEVnUDNCTnpWMi0?oc=5",
+          "publisher": "EUobserver",
+          "publishedAt": "2026-12-09T15:23:30+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -4323,37 +4278,37 @@
       "reviewedAt": "2026-11-20",
       "news": [
         {
-          "title": "Copper price claws back ground on China supply squeeze, import jump - Mining.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWNtN1dvUGdzSHlCbXdyS3d0blpPVkFzR0hmQjk3TkEzSTc1MnM5eTkyOC04cFp5VlFCOTlUOEtOdWlvTWN1cGhBVzA1Y0hJdnlZZzRSb0hIYU1DdkFMLWpOU3NsMzQ3NDNQdDd0ZFRUT2ZpQXpoSm55N2hlVFRnbVdGXzFIR0tjRG53SERPNUNUODA3T1F3b2hn?oc=5",
-          "publisher": "Mining.com",
-          "publishedAt": "2026-12-09T01:53:58+00:00"
+          "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1VIRTRLc1RSZEZlVDhCNW1wTTBNY3p5UC1ZYWFtVG1BM3R3dXpmbHZQX1NVOUxlTWx4UjdUUTYtRDVNcWdjRXZfNFB5THZpNl9FaHZzQXYtUWNJYVYwc2Y2bDlaNTFYOEJwR0kzUVA4c3ZxVXNOSU5wZWNXeHhxc3NrQTdIeXBQVWx6VnFESklXNjdpTWpmbk1ON0M5dkk0REh4cloybGNDcy02VkJVa3BaOUc?oc=5",
+          "publisher": "Bloomberg.com",
+          "publishedAt": "2026-12-11T02:31:00+00:00"
         },
         {
-          "title": "China's 2027 GDP growth to slow to 4.1 percent on export, property headwinds: Citi - The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWmNrYTRFdEdJZU9hVFFSNHhOd19kZ2pyZUZKeW1jQ1daRDZnY28zc2JIckkzM1ZrVHI0T0FPNDk2WWZDRDh0cmtQVVdJb2F0LUFzaVk0RmxacnphZzBEczdvMHNKZTJGRTU4Y281RkRVUTZSNnZyeW9lRl9oY3FWMVNVdFV0NzIzRERpTW5rNEsxWm9Jd2U5Znlka2M1bFBQRGE4M0JHai1lMjZVR0hOdWZycDlKbGRMLWZhQ0YwTW1BZ0FlcGRhNjVwb1E?oc=5",
-          "publisher": "The Standard (HK)",
+          "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-10T20:16:22+00:00"
+        },
+        {
+          "title": "China's Leadership Orders Scrutiny of AI's Impact on Jobs - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3B1OFVQaTlOMFZQMy1rckFJWTgtY1hqTjRKM3MwQ2FwVFBFNC1iY09DV0VESnBzbWdHYndmQzI4NXdOTld3MmNnaFA1bllINU1XMG5hU0Z2QXBhVEFDbHgzMXBsVWlQMmt0Wmg5dXVZdFRHTk9hR1FRdDZ2c1o2R3Zxak8?oc=5",
+          "publisher": "조선일보",
+          "publishedAt": "2026-12-10T13:08:01+00:00"
+        },
+        {
+          "title": "China's 2027 Consumer Subsidy Stays but Shifts Gears: Central Economic Work Conference Signals Move from Trade-In Stimulus to Quality and Efficiency - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncUtOV21IVlpROHVnczNDNlZLM0ZhTkszbG94TXpVanAzbnZweVZ3UHhZdmJxaVNrNEFZdjBCbFBXQjJlQjVNallUN241Z1lHOURJeFdHemZXdGY0QnhMQ1JudDF4Mk1FVDMyY1I3T2E1T2szLXc?oc=5",
+          "publisher": "BigGo Finance",
+          "publishedAt": "2026-12-10T11:25:00+00:00"
+        },
+        {
+          "title": "Citi forecasts China's 2027 GDP growth to slow to 4.1% on export, property headwinds - China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVVtSC1vVlE1ZjQxdVE5S3VGdnZLUkRJMGhxQmxzcTdlYjB6N3pNVXl3bmJiMDQ4dmMzN1Fud3ZNMXdocUZCY01MclY0cFFNaklVMEJ4a3JRODlxeGt6bWQ0R0pzVjZKbEd0aUpwSTUyMU5mWTdZZjNnNTZUNDJpY2hQczNsRXVJcE9VSDRsYmJCU1NxcjRjYnhXOA?oc=5",
+          "publisher": "China Labour Bulletin",
           "publishedAt": "2026-12-08T07:58:27+00:00"
-        },
-        {
-          "title": "Iron ore slides as China stimulus hopes vanish, supply pressure persists - The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR1VydjJPQVZQT0dSNW0wZE1JT0hlc2JuSFE0LVpyOEtxalNKdHk4VWRKbmgxWlpyb3p3cDhhbFpGY29sUkxXcWR1VFpQLU5vb0VybWRCd2NCQ0Nncld0d1JvU002RWJqZGRXSmJtUF9nekl3TWQ5S0NNVEZ0MERyaEpad3dKd3hVaENOWk9naEMzdlFKT1k2Ui14UHJjYzNpTnRGcERaYnRRdUd4X1Z0d0lGdExaa0k3el96dnZ2eHVkbDA?oc=5",
-          "publisher": "The Standard (HK)",
-          "publishedAt": "2026-12-08T02:58:11+00:00"
-        },
-        {
-          "title": "China investment falls 8.1% as Beijing plans economic support and industrial modernisation - CEO Magazyn",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82dGpPdE8wS2Q1ekZwNUJDb3VKZWNqcWliLTJ3aDdhVEIwbFcycmhrSTV3S0ZoNU41OUhuaDlUanlFRWQyLVVyNW5LUFVrU3ZWZkxSTWRtUG5MeVNsc3U0ZFhPSERJOEpIaERQSVdUT2ZyUGc5Q3pn?oc=5",
-          "publisher": "CEO Magazyn",
-          "publishedAt": "2026-12-07T16:41:22+00:00"
-        },
-        {
-          "title": "China's National Team Is Back: Mapping the New Equity Market Backstop - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREx3T21tRVZ4enU4Z3Vob1hMNUxDbk91WUhpZjQ4bkNza20zZGpFaWhyMVhncExVVk1MSFpzeXVocllvcGN6eElGb2IzRl9BUldnZjdHSTVzYmRNeHJWVnM1VVpQNm9jbHdTYmx1VzFzckZJaXFSQjRYUnFrMXphUEN0TjRtTjA?oc=5",
-          "publisher": "The Dark Side Of The Boom",
-          "publishedAt": "2026-12-07T11:30:30+00:00"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     }
   ],
@@ -4366,8 +4321,8 @@
       "parser": "fed",
       "description": "Official FOMC meeting calendar.",
       "descriptionZh": "美联储官方议息会议日历。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 23
     },
@@ -4380,7 +4335,7 @@
       "kind": "cpi",
       "description": "Official consumer inflation release schedule.",
       "descriptionZh": "官方CPI发布日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-11-27T21:13:18Z",
       "status": "failed",
       "error": "HTTP Error 403: Forbidden"
@@ -4394,7 +4349,7 @@
       "kind": "jobs",
       "description": "Official employment report release schedule.",
       "descriptionZh": "官方就业报告发布日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-11-27T21:13:18Z",
       "status": "failed",
       "error": "HTTP Error 403: Forbidden"
@@ -4407,8 +4362,8 @@
       "parser": "bea",
       "description": "Current-year GDP and PCE release dates.",
       "descriptionZh": "本年度GDP及PCE公布日程。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 2
     },
@@ -4420,8 +4375,8 @@
       "parser": "bea",
       "description": "Next-year GDP and PCE release dates.",
       "descriptionZh": "下一年度GDP及PCE公布日程。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 24
     },
@@ -4433,8 +4388,8 @@
       "parser": "ecb",
       "description": "Policy meeting decision dates, in local European time.",
       "descriptionZh": "欧洲央行决议日期，按当地日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 17
     },
@@ -4446,8 +4401,8 @@
       "parser": "boj",
       "description": "Policy meeting dates, in Japan local time.",
       "descriptionZh": "日本央行会议日程，按日本当地日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 14
     },
@@ -4460,8 +4415,8 @@
       "datePattern": "29\\s+November\\s+2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4473,8 +4428,8 @@
       "datePattern": "November\\s+30.{0,30}December\\s+3.{0,8}2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4486,7 +4441,7 @@
       "datePattern": "December\\s+9,?\\s+2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-12-06T20:27:33Z",
       "status": "failed",
       "error": "HTTP Error 403: Forbidden"
@@ -4500,7 +4455,7 @@
       "datePattern": "December\\s+11,?\\s+2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-11-20",
       "status": "failed",
       "error": "PDF source requires editorial date verification"
@@ -4514,7 +4469,7 @@
       "datePattern": "December\\s+14,?\\s+2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-11-20",
       "status": "failed",
       "error": "Expected date text not found; editorial review required"
@@ -4528,8 +4483,8 @@
       "datePattern": "December\\s+14.{1,5}15,?\\s+2026",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4541,8 +4496,8 @@
       "datePattern": "3d\\s+day\\s+of\\s+January",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4554,8 +4509,8 @@
       "datePattern": "CES\\s+2027.{0,25}Jan\\.?\\s+6.{1,5}9",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4567,10 +4522,9 @@
       "datePattern": "January\\s+10,?\\s+2027",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-08T23:30:28Z",
-      "status": "failed",
-      "error": "The read operation timed out"
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
+      "status": "ok"
     },
     {
       "id": "jpm-healthcare-2027",
@@ -4581,8 +4535,8 @@
       "datePattern": "January\\s+11.{1,5}14,?\\s+2027",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4594,8 +4548,8 @@
       "datePattern": "March\\s+15.{1,5}18",
       "description": "Primary source for a curated event; an unavailable or changed date is flagged for review.",
       "descriptionZh": "已整理事件的原始来源；日期无法核实或发生变化时标注待复核。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4607,8 +4561,8 @@
       "datePattern": "November\\s+24,?\\s+2026",
       "description": "Company announcement confirming the scheduled event; the outcome remains unknown.",
       "descriptionZh": "公司公告确认的会议日期，会议结果仍未确定。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4620,8 +4574,8 @@
       "datePattern": "December\\s+2,?\\s+2026",
       "description": "Company announcement confirming the scheduled event; the outcome remains unknown.",
       "descriptionZh": "公司公告确认的会议日期，会议结果仍未确定。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok"
     },
     {
@@ -4633,7 +4587,7 @@
       "bondKind": "nominal",
       "description": "Daily par yields. Observation dates are separate from retrieval dates.",
       "descriptionZh": "国债日度收益率；观测日期与抓取日期分别显示。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-12-01T01:55:57Z",
       "status": "failed",
       "error": "No valid Treasury observations; retain prior data"
@@ -4647,7 +4601,7 @@
       "bondKind": "real",
       "description": "Daily par yields. Observation dates are separate from retrieval dates.",
       "descriptionZh": "国债日度收益率；观测日期与抓取日期分别显示。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-12-01T01:55:57Z",
       "status": "failed",
       "error": "No valid Treasury observations; retain prior data"
@@ -4661,8 +4615,8 @@
       "bondKind": "credit",
       "description": "Monthly staff research series, subject to revision; not a daily credit quote.",
       "descriptionZh": "月度研究序列，可能修订，不是每日信用利差报价。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 646
     },
@@ -4678,7 +4632,7 @@
       "allowedHost": "broadcom.com",
       "description": "Discovers explicitly dated future earnings announcements.",
       "descriptionZh": "发现公司明确公布日期的未来财报公告。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
       "lastVerifiedAt": "2026-12-06T20:27:33Z",
       "status": "failed",
       "error": "HTTP Error 403: Forbidden"
@@ -4692,8 +4646,8 @@
       "url": "https://news.google.com/rss/search?q=Boeing+%28stock+OR+earnings+OR+production+OR+FAA+OR+orders%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Company-name search, a strict 72-hour publication window and title/link deduplication. Coverage is not exhaustive.",
       "descriptionZh": "按公司名称检索，严格过滤72小时发布时间并按标题及链接去重；不保证完整覆盖。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 25
     },
@@ -4706,10 +4660,10 @@
       "url": "https://news.google.com/rss/search?q=Autodesk+%28stock+OR+earnings+OR+guidance+OR+Forma+OR+Fusion%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Company-name search, a strict 72-hour publication window and title/link deduplication. Coverage is not exhaustive.",
       "descriptionZh": "按公司名称检索，严格过滤72小时发布时间并按标题及链接去重；不保证完整覆盖。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
-      "recordCount": 19
+      "recordCount": 20
     },
     {
       "id": "stock-news-AA",
@@ -4720,10 +4674,10 @@
       "url": "https://news.google.com/rss/search?q=Alcoa+%28stock+OR+earnings+OR+aluminum+OR+alumina+OR+acquisition%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Company-name search, a strict 72-hour publication window and title/link deduplication. Coverage is not exhaustive.",
       "descriptionZh": "按公司名称检索，严格过滤72小时发布时间并按标题及链接去重；不保证完整覆盖。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
-      "recordCount": 9
+      "recordCount": 25
     },
     {
       "id": "stock-news-UNH",
@@ -4734,10 +4688,10 @@
       "url": "https://news.google.com/rss/search?q=%28UnitedHealth+OR+UnitedHealthcare+OR+Optum%29+%28stock+OR+earnings+OR+Medicare+OR+medical+costs+OR+DOJ%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Company-name search, a strict 72-hour publication window and title/link deduplication. Coverage is not exhaustive.",
       "descriptionZh": "按公司名称检索，严格过滤72小时发布时间并按标题及链接去重；不保证完整覆盖。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
-      "recordCount": 13
+      "recordCount": 20
     },
     {
       "id": "news-trade",
@@ -4748,8 +4702,8 @@
       "url": "https://news.google.com/rss/search?q=US+China+tariffs+export+controls+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4762,8 +4716,8 @@
       "url": "https://news.google.com/rss/search?q=AI+capital+expenditure+earnings+data+centers+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4776,8 +4730,8 @@
       "url": "https://news.google.com/rss/search?q=Middle+East+oil+supply+shipping+ceasefire+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4790,8 +4744,8 @@
       "url": "https://news.google.com/rss/search?q=US+Congress+government+funding+shutdown+budget+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4804,8 +4758,8 @@
       "url": "https://news.google.com/rss/search?q=Federal+Reserve+inflation+interest+rate+outlook+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4818,8 +4772,8 @@
       "url": "https://news.google.com/rss/search?q=Treasury+yields+private+credit+refinancing+risk+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4832,8 +4786,8 @@
       "url": "https://news.google.com/rss/search?q=Ukraine+Russia+peace+negotiations+sanctions+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     },
@@ -4846,8 +4800,8 @@
       "url": "https://news.google.com/rss/search?q=China+fiscal+stimulus+consumption+property+policy+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "description": "Google News RSS discovery; publisher links are context, never proof of a scheduled event.",
       "descriptionZh": "Google新闻RSS发现渠道；标题只作为背景，不用于确认未来事件日期。",
-      "lastCheckedAt": "2026-12-10T02:57:45Z",
-      "lastVerifiedAt": "2026-12-10T02:57:45Z",
+      "lastCheckedAt": "2026-12-11T05:49:58Z",
+      "lastVerifiedAt": "2026-12-11T05:49:58Z",
       "status": "ok",
       "recordCount": 5
     }
@@ -5009,158 +4963,158 @@
       },
       "news": [
         {
-          "title": "Boeing Says 2,500 Job Cuts Won't Affect 737 MAX Output Boost; Wing and Fuselage Supply Chain Is the Real Constraint",
-          "publisher": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fQjdtak9SQUIyRlA2V2ZwODl4Ykl5aTBsVzZYcGpBMXMxT2szYlRMdGVLbHdwVUVpNzVqZFRPTkN5S0xNc2NWSlEzTTMzbEVjYWJna0ltQjBFc0JzS0tINHk4UGFEWW16UTYzdmkwc2tSWG1TZkE?oc=5",
-          "publishedAt": "2026-12-10T01:35:00Z"
+          "title": "Boeing lays off nearly 500 workers amid push to boost 737 MAX production",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHZEbk85WUF6Y0hJYXFtX3F3cFp1Y0dBSjhLSUFhc2JzRzFSYnY0M3lQeXZyUmFPbTZFc1ZEZkg1Um1QWkVYOHY1Q0hBMDVxU3ZlRGtWVHZzTDNPVHA0VFJWc3BDbndFWHJsaGtkV3g5b0kzQUVSZ0FBUzV2SGdURHdEM2w4T0hMX1ZxY0pWTGVfME5fOGJpOUY2SUtpQWdF?oc=5",
+          "publishedAt": "2026-12-11T05:39:56Z"
         },
         {
-          "title": "Boeing lays off hundreds of Northwest workers",
-          "publisher": "OregonLive.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTFGLVRxZXcteldBZTFwdWpjU3VxQUtOajRlVzIwZllJZnk1RENwQjJvU2xqR2VJcEJxWnlneXhUUFlDakJkam9UeEZxUW90NzNVSGVubWZfcW9mVWJjaVR3aHJNSDZPbmxPa3JRZDg3ekJ1MlNkeU5mckpXQW0wWGtXanlfbERJaWcwc3NZUDBucVd6a1dHUk5jeDA1Wm5CZHNjZzNrVHdPMjMzanfSAa4BQVVfeXFMUEExRi1UcWV3LXpXQWUxcHVqY1N1cUFLTmo0ZVcyMGZZSWZ5NURDcEIyb1NsakdlSXBCcVp5Z3l4VFBZQ2pCZGpvVHhGcVFvdDczVUhlbm1mX3FvZlViY2lUd2hyTUg2T25sT2tyUWQ4N3pCdTJTZHlOZnJKV0FtMFhrV2p5X2xESWlnMHNzWVAwbnFXemtXR1JOY3gwNVpuQmRzY2cza1R3TzIzM2p3?oc=5",
-          "publishedAt": "2026-12-10T01:25:00Z"
+          "title": "Boeing lays off nearly 500 Washington workers in commercial aircraft unit",
+          "publisher": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRGVuVnMwcEVJbVkxRmxqemV6dVowMUI3YmdmM2duYl9jdjgteWVCVERfU1Y3RWE3WTlDd2tMSmtIZU90UVVPOEhCZFFPNi1CN2h1NWpDWVVVdnNibGowUmQzYmFvYTVQWlJGQmw4Q0Z5SjQ1aUdjQWtZUHBySFlneTA0STZMUjlZUG1fSVZPVVZjRkF1WG5JcmNvRXQ5MFRyN2RGYWFONGtWOEFIZ1duY2dlSmxON0h6enpwbHJfOGpwX2VnNDhnSE1fNy14VE9xOW85cVFvcVV5dE9Kb1HSAeMBQVVfeXFMUEhTUzVocGt4d2trMHowb1FaSXd2djQ1UFR2S1pPU19KTmRVSE1iN2hNbzhpLTlqZTdWOFJJQmNtdUxvbll3VFBJMHZtVERVeFZwSXpvSlk0SWlBbFJIOEdRaEFQWUlhVFB5bFRVUkgwSHo5NDRUSnF0SzRyc1F1NDIwZlRueFpZazFSYzV3cEFGTmtvbHJwZk9kV3FNUmxaT2lkaV9ET1V4MkZ0NkVadmFrSGRyQXZIaDdnTHhjZGk0QUFwNzNTcWRNOEtDUHBGSkE3RWdSWjgybGljVXhXdElNMkE?oc=5",
+          "publishedAt": "2026-12-11T05:35:34Z"
         },
         {
-          "title": "SPEEA says Boeing Wichita union members not impacted by layoffs",
+          "title": "Boeing Workers Receive Layoff Notices",
+          "publisher": "Aero-News Network",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2xVVVRBZUx2U3VhWmh0WWRnZXdNRFRBSWE0R1BpQ3dyVjU0Yl9sLVAzNHdUdUt6cmdRT2RjSHA0Mi1Oa0JwX3hTLTg4X3dvdTdsN0RkM2Z3eTlFR091S2V2TDA0bnYtUjBnSGwzNEpPZ3lwdU5vbS1TRW5sZ2FEN0Mtc0RDZXBSRHEyMkJzWkUwWmUyeFlr?oc=5",
+          "publishedAt": "2026-12-11T05:00:34Z"
+        },
+        {
+          "title": "Boeing cuts jobs while chasing higher 737 MAX output, nearly 500 workers receive layoff notices",
+          "publisher": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGU4aGwwaGRmUGRraC00WWdTOUpCbUVXUnM3TXdHd19ZMXhVcHlsWFRmRGNvZUdPSVlCX05IdlpfMHlfbU9zVUFqMWdoaXNvMU1iT1E5Skc5cGpXLWQtUmdFc1lqZ2Y3N05DOGdXR0RORGFFRWx5anV3eklmeTdURGxrVllJOWFpSWw4MjkwRHZQRWtNNU5YQ29FTUpydkRvS0Z3ZEZEeFI0M2k0MzFpbXY4LWFZQ0FFQ1ZMc0lMcmFDZFNNd2JjMkdQSlQ2S2pHM1hLTnRPVEhldXlaWUF1UVJEOHBEZ9IB6wFBVV95cUxPdnNTVFp1YU9acFVNY0xMa3JSM1hsZm1OdW1TYzY3QmNLR01QZFlSdUsyNFFGVEJtSnJfUFhBOU15TFRWTG5VaXl4TnA5NTdkbE1SdUhRcFM1QVJLVmNnSkVOaFdMNnFIQnhrbV83WFhNVjA3dzkyWEdQdTJZNnN6cUdyMVctUEVuTHEwc3hpREVFeWZpZm9DSGc1OFVIQTY4RmdhT1dFMHNLdTBTdWlYQ3I5ZXlpZjlMNWpaWjU1SHQ1Xzd3MUdia29udFVvQWRKdlVKeXJkWmRaS2JsR1I0R0pKZDdiX0FhVkZR?oc=5",
+          "publishedAt": "2026-12-11T04:17:13Z"
+        },
+        {
+          "title": "Boeing accelerates 2,500 job cuts plan, issues 500 layoff notices; 737 production ramp-up remains a concer",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1RqYV9VR1JCV2NXbTdheDVKbnNJT3hBekF5cjJ5Z21qa1BWeExvbEJnZE5OYnNWMnlfdVNXd0JpbVdma0dfQjBUU3hMLTJCUmZlVU5qa0lZaU1ENlpHOWJBS3FBVWc2SGM4TzRpNWN5MUU1OTZUSzlWemkwNjk4SExXMG82QTVjUnlMSTZidnNpWFloaThQLXlUVXdqSEVjRFlrOHBmclN3dXQzam94cENpd1RINmJ6Q3o5MlV3N0s4dGo2Zk9BcjhaQ280eHRYU3lYcjVyZ1pPbVhOTnNEeG1aUTBSZDdsLVBqR1dvWjFweURweVHSAfsBQVVfeXFMTzdkenRuRDROX0VGR0tYSFFjOEp6R1pBZUUtRkl5d3NXa0praHB2UTZhcUwwQUJrT1IxcWVneTlCWTJSM3BVUjRmSkE4R016MlZFV2ozanNfaW9GSnNXUVdrS0hJM3JSaHhxblc3WnY5aW9xNFc5aWh1VS1VUER1bHQwZ0Y2cjRfWWpZa2ppZlFELUNtN0s5X2J1WnZKOTJoRGpzTFk5eGZKZnBfNUR2eGkzWEhpaVBEZk5SWlBHNDh1UjJRNGUtdGxKakVqcjgxbG84cU5NZDR2bGN6MUswWVRaWGFwa0h0Vm8tSmdkTDl3TF8tUlFycXZlb1U?oc=5",
+          "publishedAt": "2026-12-11T03:35:35Z"
+        },
+        {
+          "title": "Boeing job cuts raise workforce concerns amid 737 MAX recovery push",
+          "publisher": "HR Katha",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWllNN1Y2MlFSRTNEMkVwVF9LTFcwT1dULWNqRU8wWTAwWGhaM3lXSUQzUlNSZG9KdkdpZ1N4QThMS2xjd29MaEZaRXBSRXBHTEduZmYtUDNic2VicWNlai1INmc0YldNNGE1UVJTN1hMa3FXQjVoNDFnWWs5THdaV1BEeXhvN29IYXVud3BVRVI0a19BVm0wTG9Xa3RfMEZPeWtRZXhscw?oc=5",
+          "publishedAt": "2026-12-11T02:57:47Z"
+        },
+        {
+          "title": "Boeing Stock Slips 6.9% in a Month: Is a Recovery Still Possible?",
+          "publisher": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObjVuUm96RnZhSWc0dkVGdFB3YjE1V3NQNkU5T3V3ZXVLTzg4aUtjWUtPdU1iZ3VfaFlVbzVxU2lZdnVtN3M0bkRjWUV3QTE4U2dOZWNnYmljSWlzenJNV2tqcmRNY2xJRk1kc0w0OUhGRldyVU9TU3U3aWpXQnJxYUxYdGMwQnQ0T3pRRlFPdG5YVWdKb2pxMDZxaEFPQUxRSkhvcEdfWlNxY2tDbGJtYS1GOXJUMTdKYlRhdks5bmJvTFY4YWctWldEU3lCODZ1cDBrRmZ2dHBDdnRxX21qWA?oc=5",
+          "publishedAt": "2026-12-11T01:51:05Z"
+        },
+        {
+          "title": "FAA Issues Final Special Conditions for Boeing 757 Network Connectivity Modification by Teledyne Controls",
+          "publisher": "Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4Wl8ta0VYWVdvbXRMZFo0UzM3dG5GVE9IR1RveDRuZDhINWNBQ2pwakZvYzF2R3JXZHI5empWSk9NeGxGN3RGdDE0VDR2TmdJUzd0cjFLSmdWWW5xRGZYWndNUWF2RDN4U1A5WGRKR3Vub2c?oc=5",
+          "publishedAt": "2026-12-11T00:45:07Z"
+        },
+        {
+          "title": "Boeing Cuts Nearly 500 Jobs Amid Production Challenges",
+          "publisher": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEUHZxYjNjckhKejVINlA5ZjlfR2FhWnZVYWtkalRpcFlxNFF6MVVvQ1ZQZGtqWks3cDVPNXZSWkpJSGpNOGJTTndxcXRVSGtka29TSE0tS0wyeXk4eERmWXdyb1I?oc=5",
+          "publishedAt": "2026-12-11T00:02:39Z"
+        },
+        {
+          "title": "Boeing's First Everett-Built 737 MAX Completes Maiden Flight, Marking Major Milestone for New North Line",
+          "publisher": "FL360aero",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFEtQWRaY3RSRlZKaXlvVFdLYUV6SkVrVjk4NUFrRVVFMXJKLWc0YUhrZmxxYVFNWFZ6ZVlxN1JBLTR6Z3hLTXNSTkpqVGhPdWhGR01wOGJHUjJFR2w5N2IzYkxIbm9NODBTalhjVmFNaUkzQXc4WUkxNkFjZTZJMzQ0dHpoMjRaNmM2SG9sbUl2R0R0ZE1kSEc1Wk5MQjVlekFNQmVveUUtVTJJanJXSTZGZGJMX2hVSURFcWMzVlZUTzE3bnRSVHc5T3BwR1J2QXpv?oc=5",
+          "publishedAt": "2026-12-10T23:43:35Z"
+        },
+        {
+          "title": "Why Airlines Keep Choosing The Airbus A321XLR Over The Boeing 737 MAX 10",
+          "publisher": "Simple Flying",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjVnbHVFNThuRkU4djdCOFBWZFI0dEVuWXR6dUJrWTFkN3p1UjFKcklmc3h0UVlnMHVRVXFpZkxTM0NRNmdlRS1vU2h4dktic09RSDRHMUFraF8zd3FsUmM3ajJPeUF1ME1qU1YyMlpwakhsQUhZZm1KMF82YWFEeVNZZEsyaVVIRTFmdF9rRzljUHVhT292bnZn?oc=5",
+          "publishedAt": "2026-12-10T23:33:36Z"
+        },
+        {
+          "title": "Boeing’s first Everett-built 737 completes maiden flight",
+          "publisher": "FlightGlobal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVY0WnFOOXptWWxNakFnLVQ2LW1FZnRKREFMN004OWc4TklyZ0ZWRGgwNDlNUzRRcjNzLXppOVVxcHBFNEJJRms5Slo4NmNSZ0JKOXN0SDNLU1NXXzc2ZGZaalU0bWQ2ckNiOW1IMm4zUFU5c1k0VHhOMTBQX1RNYkYwSDJMOXg3R2tUdU9aN0JhVm9JUGRVTEF0OURRVE5XSFRXMWRB?oc=5",
+          "publishedAt": "2026-12-10T23:06:59Z"
+        },
+        {
+          "title": "Boeing Shareholder Alert: ClaimsFiler Reminds Investors",
+          "publisher": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPV0cyQVBuSUhBU25mZXpiS2plbnFrcG1TZXFkaEk5Z25ULTFMZEZuVGF1eFRPVlNmRU5wMFJrbnh5eVlWNXFramFKMmw1WWZTdTM4djQ0WGItZzM0Z3p5YlFRREoxa0JaemJ0enJyQWl0SkxodlhHREgyZmNhcFFaZWZOcHY4cHBZeWdYVHhlVko3Z1U3a3JNOHpMSDBYUG9DM09XMGJCREJjdTVpQ1ZhTUZEaUd0R1Z5X0lxOHdyZWQtXzdYWUhtMDR6QWl6aV91Zk11WUFvTW5weGVWTDR1TVIyR3MxSXhCb0pPT2g3ajZsTU1JLTBIZktjQU00UXRpNVNqd21TS005NzNXVmdiVm5WOFdCMzNZNFY1VDdVcjU1SmpkckpYbEJnbUxyX0FzZGNmdWVtNmN5aFpNUVpiS2pyeXNpendMeHlWOFlCMk5xNDFTR2hLNGRlejM?oc=5",
+          "publishedAt": "2026-12-10T22:21:34Z"
+        },
+        {
+          "title": "Boeing commercial airplane layoffs begin, hitting nearly 500 WA workers",
           "publisher": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3h2RnJaUnBNUEo3OE9TNC1JcWtjVWItWHBrcExJVldLUFBJb2owV2xORnYxVVJCOFJnZUF4ZHNoOGxWYS0zcjQwUjA4R2VsS0haa1UzQkZFNFg1bzBHdi10QmhBaWVrc1NlVnJQeGUtaVRwUWFET0xRQWUxREpWaG5TUk1jS1FLTGhPN05jbFp5a1hKek1JSk9OZzBzWmY1?oc=5",
-          "publishedAt": "2026-12-09T23:31:00Z"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNME41c05zOGxITHUzcDJRMDNiXzdENXA1ZUt0UFJFLUZVUUdWR1ZaNEpTSFdMTkM4a2RxVk5TVnF0aXFDNEdrWjV2T2JvOHhrYjQwMU40RHR4MmRJRjB1MC1Nc19vSk9Pc2NpOEhuZzFKc0NOQVIwdG9oU3hzdjNPdnA0VUhkZHlRamloTjYtUXNob0pEZjdkZUxpcEtPdE42Tlo0?oc=5",
+          "publishedAt": "2026-12-10T22:21:00Z"
         },
         {
-          "title": "Boeing to issue layoff warnings to 326 SPEEA workers in Washington, says MAX production won’t slow",
-          "publisher": "MyNorthwest.com",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Tc05CYnZLdlFCc1p4Mk12T3llWFlDc0Zzd3NxRGh4ZTFGdG9OLTJMOUp1WUFEaGk0M3N2ZWVmMGNUZVhObkRlMUVRdU5SLXVMM29zbE1xSFFhdjdIa1V4RjV2aFltS3F5ZGRyR2VjWWt5aVFhU3U2VA?oc=5",
-          "publishedAt": "2026-12-09T23:30:33Z"
+          "title": "Boeing Layoffs Raise Questions Over 737 Supply Chain",
+          "publisher": "Mexico Business News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2h0enVlTDg5c1hpdFJRUTFJdnFkcjFvN1M0X1JJdi1zekItRkhLSXNBeGQxSEZkSmNJS09pbC1NTldJVjRPSXhJeXlQVzBpRjBFY1JQUjlwT1N6ZDJkQk9SakFCb1FjNjFlSzdiRUcxZ1labS1WZ2c3THVFajBlR01XTjNrcEE4VWgybzhISllNYzhiUE1FdjNyTQ?oc=5",
+          "publishedAt": "2026-12-10T22:09:56Z"
         },
         {
-          "title": "Boeing to lay off hundreds in Commercial Airplanes division",
-          "publisher": "HeraldNet.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc29SNWVpOW42M0wyU2FMQnRUNkJXSmI0Wmhyb29IYVNvdTIzMGJuZkRqNEVGLURyQ0V3MHMyeUVwMEk2WVJ4dWo5UHJ0WlR6R2x3R3RYakFmOTRLcWJza29zNlp4N0pKV2pRN3dVREE0bFIzNGhYOENIZzl1dGhpUDl3T1pqWUE4SFdoc00zRW9fWFcyYTNsUnBEVEdzUQ?oc=5",
-          "publishedAt": "2026-12-09T23:24:10Z"
-        },
-        {
-          "title": "Boeing begins first wave of commercial unit workforce cuts",
-          "publisher": "The Air Current",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDY0UmRHcF9QWUk1UkJpRS1yMS1DWkxXaGFxaUpiY0tsT3FoZXhLMUR4MERKYmRLdzMzVE1TU0RFRVU3NHRQQWE3Q0x1dGFwa2JxalYzQjNOSWZUZ2VlMFRYZzlzd3Z1Z3ctQlhZaVFQbHplZWczdC1RckdtWUpsQVRvdXlMZTZhTDFEUk5SZFRJM1ZudFFKQ2MxaW1mb3Q5MUpZ?oc=5",
-          "publishedAt": "2026-12-09T23:21:26Z"
-        },
-        {
-          "title": "Boeing to lay off more than 300 employees in Washington",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlhJeVYxVk1nWDREQmphd2tpQUpfYnFITnZzR3VoSmZqS0JySFNfOXVJT3JlOHNCNVpVTHFoWFJ3aGNCQVd4QjhqSzI0NTRxRXZpQ1ZsV25oVkVXZ0ZXNUVWTFZqaHZ3WVM0VTQtQldqUkFHWmJTQnA1dXBCX1hFSGNnS3lTcnRPU0NsNHItQmcxUQ?oc=5",
-          "publishedAt": "2026-12-09T23:01:03Z"
-        },
-        {
-          "title": "Boeing says layoffs will not affect 737 MAX production",
-          "publisher": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEU1g5X3FYLW1WaVV2VFRCYlVmWWNXcXlsbEM3X2RsSkZKbjBiNzN5VGFUM3dkQTVfLWd1dzlwYXA4OG8tMDJDR2VQVlRBY1RwcGtN?oc=5",
-          "publishedAt": "2026-12-09T22:53:48Z"
-        },
-        {
-          "title": "BA Stock Layoffs Alert: What to Know as Boeing Prepares to Cut 2,500 Jobs",
-          "publisher": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVBtdHdQWkQzdldWTWg0bklYV1d1S21idU9HMjBxdzN1b0VYX2JDMDZxZ0JmbWNYazJSR0U5YUVpR2s4Y0IwR3dMTmNQMXhaM0hIWHpBcFM3MVRNaWdZazFodVVhSm9IdGcteFpwSjN4YzZfZWx2RUdteUM5RVdaVzVWeERKVmdtOXJRSkZQMDlyd0pvMVh6bGo5V3BWWmMtQUMxaVlMazZZcHA1U0lDNjlTLXIyR00?oc=5",
-          "publishedAt": "2026-12-09T22:18:43Z"
-        },
-        {
-          "title": "Boeing to lay off 300+ Washington engineering, technical employees in newest round of cuts",
-          "publisher": "KOMO",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPakoteHJZVF85cDl6eU5zSmExSFhtdE1mdjQzMkpDbzN1SFZQbGkwZ2VwV25XbUhvWm5sMnllQ1VrVXNfNk42ODlUYWlESXIzRWVQcW5uenoxZng5V2xJYk5SS2tnWEVnMmlsVDNKNUNCUm5QVzJYVHN4WllGanFwWUFZYWt0S1BHQTZxZnB5WXhpNHd6Q1lyVjEwUER0WEhXNkE3X1FjcXVMYmw1YU14WmxreEFKZDBzc0FJVlB6N3lxZXVBNkdwcEtzbUZwUTZTSFN1NENmdGM1SGhtaXdJb2VnMG1CcWF5THNPYnhEdG1IVUJrUURELVVZc2EwVHk4aHBYSnd2QVkyaFFRUEgxRHBLZFMzQTR2TU82elY4UW5GWk9tcjZ2WUJnTWNfNUlwRHQzaF9COFpmUS1SMENEVmNoWGZjT3RwbEpBMkhzQ2s5R2gtb2dqTkdyUzZMM0lDM1VXeWZPaWgyRGhlUERF?oc=5",
-          "publishedAt": "2026-12-09T22:14:42Z"
-        },
-        {
-          "title": "Boeing (BA) Stock Still Looks Like A Bargain After 34% Slide",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTJsVEJ0Vl82TWdhSHlmb0NBRW9yVC1vVDU2UG5sZGFfNk1uTVdYajBlQ1BKUTBQbnV3NTlMZEpwTkl3NlpWOXJPS0ItNXEyOWoxSXFXdnJBSDZjTVp5TFlveVNxTEpSSjhHa1lFVnlsTjAxbTNERnNNMXd4Rkd0UElGQzljYllsLTc5ME5IaW5jSnVRems5cHZQdF9pVy1MR0VzVkN4c2hwRVcySkdQbDNKLVBfZTRnQTNkbjcxY1DSAcYBQVVfeXFMTTlnY1EzTV8yNkJ2YjBEOVp3cTVNSVZKUnZ2WERyWGxOT0tTRE9QdVBsNXRVLWJnNzduVEJBMWl0SWRVU0NILVdFM0hnaDFEQzBaVmI4QVZ5ZjVsYnlGMG13Qm85NUdvX2pPSFNMUUlPTVNnRVZKOEY4UzdGcG50WmVLaXZkNWRvdm5WaHlkYW92RVBJTkM0bW1CZ3dZdy1PT3MtaEVjY3BoVDBWWVlBWlNHRzJUeVFNM2ctbzR5V0VOcjN1bHVn?oc=5",
-          "publishedAt": "2026-12-09T22:11:10Z"
-        },
-        {
-          "title": "Boeing MAX deliveries slump as company struggles to increase production",
-          "publisher": "Times West Virginian",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTVlfMUliS1FOb1paZGR0UHIxZXM3SXN4RU1XZWFpQzJmX2czbGVPUFdnOFlQQ29KXzVpMS1VQm9tNDlrdDlNTmRmY0E2VUpFWWFfS0U1TUdSMlBnVlA2X3RUZnh0aXhJamxXMExtbEY3MUh1blJBd1Zkb19PM041YW1xRVNmZUJoSU16TzJEYlRTM3pBR1pDS25vSEZZOUdBczhMUkljb0Zad3JneHdrZUZnTVNTRVNTbUFQUGhzYmtva0tXbENxT19jQTJMNWpkTUlkb2Y5M3cycWRKaHBRQURwVjlBRk9IWm1aU25uYw?oc=5",
-          "publishedAt": "2026-12-09T22:00:00Z"
-        },
-        {
-          "title": "Boeing Layoffs Are Symptomatic of Its Issues. What Could Push the Stock Higher.",
-          "publisher": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UVlYanJhZmxyaUNRRnY3Y0draktFUVQzc185MjY1SVVYUkxXbnNqX2ZzWURCeTBOTWFoNkdKUU5LeXVwWmk2ck1iQkZ2cHRUUFUwMlFXRTFlb3VTb1E5eWdQczJvc3dfdHl5MzZ3SlBJZ0doWUM5ZTBYb3g?oc=5",
-          "publishedAt": "2026-12-09T21:32:00Z"
-        },
-        {
-          "title": "Boeing Plans To Cut 5% Of Workforce, Which Could Slow Struggling 737 Production",
-          "publisher": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR09aTW90cmg3dU9DUlNyUGhVMXM3T1RmUkd1aExJMTRnOEYtVjFoQ2c1VkZJSjVjZzZwSGczbnZnb0l0UWplOEROcnYxLVJ2cjVZMGFmVEtHQWlKUWNnUm0xVjMtaWdwSmM4cFZVUDJpaHppV2E2SnA1Q2hGX2t5d3puNXpLUmdzNTF4dEFqTWV5a1lnUkk4YUJQam41Ymh6MjgwN29GV0s1TVFKWEtuelJQVXFGaG1DUlh6clpvWm9QN0lr?oc=5",
-          "publishedAt": "2026-12-09T21:27:00Z"
-        },
-        {
-          "title": "Boeing prepares job cuts with 737 MAX production still below target",
+          "title": "First Boeing 737 MAX built in Everett takes flight",
           "publisher": "Air Data News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BMYWZpeG4xZGhleGYtY3JkVUdoVmxWQVF0LWYzc3I1VkNnS3U0UUdkSGN3cVpVUEpUVUhadXZhejBPSnY4R1JIU0lYbURsRWh0VkRwbGFjVnNUUkdvM2d6N0ZqZ1MwOGJkSThIZElpT3RtTWp0RHVDUlBxRVl1SDhIUUZnMmljeWd2dEhPTmZHMkxuRXF5cWpNaFE?oc=5",
-          "publishedAt": "2026-12-09T20:40:33Z"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFFISXU3LVlfM19YQ0dzMjJSRUM1WnhkRWh1Rk5UNm5wSlRLNjNKSml2ajlFUGl6YmlhWFQ5TmRLalNjei1xNzVWUngzSndtRnV1aGJ6NHlucktfa3JTV3duNmtCUy0tOGVGSFpyQ0VzQWJ2RzZCc0I1Z1RRWG5la0FKYU9nZw?oc=5",
+          "publishedAt": "2026-12-10T21:57:36Z"
         },
         {
-          "title": "Reports: Boeing to lay off 2.5K employees amid 737 MAX production issues",
-          "publisher": "FOX 35 Orlando",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZNjRsZEZrMVNsamx2TVRsRnIwXzJrbU5rYjhKM21oQ19vTHRLSWxzUjZZbjdfWGhjWnBtRTNSMzZBdW51bEdfVGZLTlVuVVJJNTRBS3I4VjNoSDBTa3JtMTZ0UnZuN3c4X0hKQWJHd3BfNldaaGdCbGplWdIBgAFBVV95cUxQb0F1bXV6WGJoVzZYX3R5MXNoZlBiZGZQQW5IcVloNV9kRFJhQ0kzb1JRM0xIeGFaR01rRWFrM2tnaDJkYXUyX3dDcGQ1UW5kdlZGLXNEVlZfTlRqZXh4Q2VHX0NDdEtxVE9WSDNGWDl2S1RnRWZ0OVBSX3dVNWliUA?oc=5",
-          "publishedAt": "2026-12-09T20:12:26Z"
+          "title": "Boeing Keeps Sliding: Why Barclays Sees 57% Upside",
+          "publisher": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2dvam9jaW1sZUZoT2xJRnVYaTBUalJkLUgySGJtNXV0REU0SHBKV0oxYnNVNTRIbHVrQktCdmtYSjNTT1NENlNCZTRnSXVHN0hueHFmVWRyNDQzVHl0bG5yVnJqWDE1dG13STB3WkQ2X1Nvb1V1NFZNdzQ0RHh2S1BzVkVNOEFtRVVxbnA3VTk?oc=5",
+          "publishedAt": "2026-12-10T21:22:30Z"
         },
         {
-          "title": "Boeing Set for Best Delivery Year Since 2018, but 737 MAX and 787 Goals Slip",
-          "publisher": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIQjNHWUJSa3hVQXdzRGhTSmIxSWN5UHNpVnhsNG0zVTF6TXBpclppRU9OWFFiNU4wYW9FUFFMWDF4a2NNRzZIOURVNDdEZzdXUFBRMnl1dC1MSTBCX2lhUFJnYnA4UXhxMEVHMk9LeUVwaTg4RlE?oc=5",
-          "publishedAt": "2026-12-09T19:35:00Z"
+          "title": "The Boeing 767 Has Flown For 44 Years & Still Rolls Off The Line As A Tanker",
+          "publisher": "Simple Flying",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXV4NEZ3VUZHa2tmdUJzTlFhR3VlYkJ5WHJPSGJHRklVak4wbzRpdHJhNERRS0FMVkFhajlVZzZiU2tyLWowSmFzSS1URnl5NWU5aG9yQVdCX1NXQi1nd2hDVWFOWHZHT3Z2UWQwVmI3Q1FMckExa2l4V1l0UmVqal94Y1Rqdw?oc=5",
+          "publishedAt": "2026-12-10T21:01:18Z"
         },
         {
-          "title": "Boeing Stock: The Planemaker Is Having Its Best Delivery Year Since 2018 and Still Falling Short",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMl9YVU9WZC1Pb3V2Q3NRVjQtanZmNlgzNWF5RDNEcGdQeDFPRzQ0bTc4ak02Y3VlR0xybDg5WnlkS1Z1MEYydnU0Nks0eUtrNUJwOTZKeWJKbTcxdTFCa1BEbWtoSnY2N181T21BSS1acEVCbDdNY1NTaGVzX19kRm53aVZKdzZsamdKZVA4UlhXZmk3XzU2d1dKcURSQ0VPZ1E?oc=5",
-          "publishedAt": "2026-12-09T18:42:57Z"
+          "title": "Boeing lays off hundreds of Washington workers as it struggles to ramp up 737 MAX production",
+          "publisher": "KREM",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGlpekEtR3d2UjFoaFRsS2d1aDJVbm9RSGQ4clhaMWNWNnRNak40aE5MdzVpV2M3M1ZpTnRnajFYb1J5ZXdHZmtJUk9wV0w4c056aXJTa2ZyN0V2T1F2bGhIQTBHSm1faGhFWWE2bXJULWhhSVRBWmZkS3lFU19hUHNrMjdscEFMdkFoOHhMSUpaU29oQTFXTm1UUGJ0aWZ2dHdPQTRLazJvd1hMUXZkTEZWY2VLQjVPcE1xaHY4ZE8weV9BTktabkh6aTR3REJDQ0Y0bVpVSkU5cFRTSFRBOVJLRTdQa09BeklzSGFhOHdtcFd5anpUSUVRUl9Qc2c?oc=5",
+          "publishedAt": "2026-12-10T20:27:00Z"
         },
         {
-          "title": "Boeing Stock (NYSE:BA) Slips, Layoff Notices Inbound",
+          "title": "Boeing vs. Lockheed Martin: Which Aerospace Stock Is a Better Buy for 2027?",
+          "publisher": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFJ1UlM0MkkwZEF2Y0d5MndIREhuQVJIamRmd3YwSS13QkVEVHJDNkZTY0xVWlZPU0RHeTR1VlhZOU9UZzZLeTlfZVJoTnhqR1FQWWR0VkpPRTVxTkFSZk53dGZEc1BOQTIyUHc1ems4aGFUOHAyT3EwdFN5M0FQR2dILXhLS2JZLTYxMjJvWXlpc083UV8tZnpKaw?oc=5",
+          "publishedAt": "2026-12-10T20:08:00Z"
+        },
+        {
+          "title": "Boeing Stock (NYSE:BA) Slips as Patterns Emerge for the Layoff Notices",
           "publisher": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkNvUlFJNHlZSXBJN2tGXy1nSFZIYnRCeHBDOTRTaHV6dDFZMTdJdUtlUDlFcTFlVDBFT0RNdmlGZkFTMmRGOWFRUVZvbllDRE9Tdkh6V0FTM3Z6ZTZZbm9zVzhpTV8wTjBkVUZ4eFNXeW5iemRQN09PX1RnYkNFaTlDTm4?oc=5",
-          "publishedAt": "2026-12-09T18:42:05Z"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamFVRFp4OWRCZTU0NVlidGJLVzBYcTI1RGRveHZBUGp1S2Nmcm9SSzNDVkVQYnNncUIxbm1VNVJLWTlVTTF3X0RFWWRNTzRoUDFvQWVTWEc1TjZaUmJmS0J1dTZkb1p4Y3NubkgxMHF1cElfeDF3TE94cDdWS2kxdEdWdGFHUDdNYW5pQnBweGtsOWNVUS1xemQyTjNOZw?oc=5",
+          "publishedAt": "2026-12-10T18:41:35Z"
         },
         {
-          "title": "Boeing says layoffs will not impact 737 MAX production",
-          "publisher": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CNDFFSjU2d2tOV2RBS0dKYkY5YW1sNHA0eXJOTVN1Sk1zWm1Gbkd4SXZUazE2SVcxS0VWRVFwUEVEcDBIQl9qcjNBT3ZOYjMyS3pn?oc=5",
-          "publishedAt": "2026-12-09T18:37:45Z"
+          "title": "Boeing: Layoffs won’t affect 737 MAX production",
+          "publisher": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjdpQU84aHctRXd2LXdXdFVlRlc1QktqQlotX3E2dnhOdTlPUEkzSGVZTTYweEdkdzNuSHRSbTNmOHcxUGJHdlFWZWlJYzNFM2stTGVNSUk5OTI5U0Vxa19oRXotMWlJZTZRZDlLZzlXQUxNcGg4TGZGTkt2N0VEU0NLMGpUbjZEb3p2blBGaU8zSUFuc1MzS25rLUJJWklxU19RQ0NqZFk1alN1X29lTlhJcDVqVFJfNWfSAb8BQVVfeXFMUGQzWjdFU1h5dUJtNVpnWDhsQS05aFFkQUVqUDFZWTdDdnl2UlY1ZjNHVTFYRFBBa25UeWN0TWQta01IMmhtZk9EdDZyR3k4Y18zQ1Z5bzJQbFRoZGxSX2dHQ0hHcDNnaFhUbEM5SUlkaWRrR3Q3MHRVODVXMDVONFhZbGZ5RXpkQ0tYWjgwczUzOUlnZFlmbzVmZkUyd1NEQlFuVUFSdnYzWXROZHpzMU1qeFBic1l0SGg4allKbmc?oc=5",
+          "publishedAt": "2026-12-10T16:04:00Z"
         },
         {
-          "title": "Boeing (NYSE:BA) Strengthens Aircraft Portfolio With Fresh Global Orders",
-          "publisher": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT09ydjY2cndEMHkyMjlkaTUxV09ReHV4WEN2STBCUUdnZWtzV1d1Xy1yNlZPNnl1TG9PdUltQ0l1ZmxJeDFXbTNZZ1BHNlpSX1pvcmhjYnQyNERpVk42azl4ZS1KS0dsU2dwS0Z6Y0xlRHRkQm0wWWFvVVp4bllHNl9mVUxBenhlZjhPQ0R4aDJVZXdOZDM5empkaWlvVUNGRW9sTlRRLTg4VjJ2NGxWTmFMQQ?oc=5",
-          "publishedAt": "2026-12-09T17:25:00Z"
+          "title": "Boeing to lay off 2.5K employees amid 737 MAX production issues: Reports",
+          "publisher": "FOX 13 Seattle",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRUFFvUS1ndTNPc2FHWWlYVXdMamdPdGpOQ3NPTExCUmhnTU9jdFBWaFRYOHlmX0VZNFhyWXgtcWlienVqZUZyOWFmcVJmNnlmdHZNRDdOOUtlNlZaN3pYLTh6OW5lZ9IBa0FVX3lxTE5lSEcwNE5La1VKSDZyaUstNDR3bmJ2b0lhazVCbTRqaTVjUGpOcXQtZGdrZDBKb29rRy1TREloNmNnNWVXY2pkYTdqX29CSW0wWDI0eDNUM0hjTldCQ2RwR3Zta0hjUDJ3bFI4?oc=5",
+          "publishedAt": "2026-12-10T15:28:06Z"
         },
         {
-          "title": "Boeing to Issue Layoff Notices for 2,500 Commercial Airplanes Jobs as 737 MAX Output Lags",
-          "publisher": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0U1JoX1dxaldlV1NPd25GRWFzY1lPZ2g4SVR1M09lMjR5V0VwX3B4RTlqTjBGaVVPdjZaYnA2QUozWTgxN25sV203NU5UODJmNUtzSGpYWjhwbFpFR0NuVHBUeV9vSnZQeFhmT0xjOWNMNldPa2c?oc=5",
-          "publishedAt": "2026-12-09T16:35:00Z"
+          "title": "Boeing Is Down 19% in a Year Despite a Record $745 Billion Backlog. Time to Buy?",
+          "publisher": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZW5DWFNNOEV3TFRRMW1ZcEQzZ1lVYnA2dlZoaUQwRWd5RmVNb3pVaURYMW9sTVpfT0M3TTEzMnotWWNNd2ZiTnEwa0RWQi1ZVlhOMFJxNVZTZ29EODNkUENXbE5rWWRacnNLeXZEc1JMVFBfYURmOGpVU0t3cWdNNzFoVEIwSjNDNjVZMFRnc0FZckpaeGJKQ19Eb05udzRnMlczTU1ZSzFuVjc4QjNPeGRPMFZ4R2x5YThyU0VRU2ZUbUVweGNvQUd2Q2JWN0RaZGMyeHlmMkZfMjA?oc=5",
+          "publishedAt": "2026-12-10T15:13:21Z"
         },
         {
-          "title": "Boeing prepares to issue layoff notices to 2,500 staff",
-          "publisher": "RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBZ0UxMExMY3F0eDFRZnJ0anowUUpDU1A0VnVUYzgyNUdnekc4dmw5S1VVc3Roa2pOT25Kb0hnMnVXYlhBWUQwdGFlUlBscnVJRWNrWHNzZjkxNHZuU2dRRkUyRTdLVU5oNkVxYTd6alRwU2ho?oc=5",
-          "publishedAt": "2026-12-09T16:12:43Z"
-        },
-        {
-          "title": "‘Not the most reliable partner’: TUI CEO hits out at Boeing over aircraft delays",
-          "publisher": "Aerospace Global News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3lsNEFDdTBYQmxzT3lYeVBUOV84bE0wWHhmODlza2RLU2tORjBadVNFSGNCQW1Ybnl1ZE1SX1ltSkg2ck96cHlKWmZ4Rm5LU2dMNmtKTjFaWUR4Q2kzUE5jWkRvLS04bk9xaEItaTNPZnNoM21iQ0E2aE92VzNnM0xSTjM1Q2FVZ2NhMVRR?oc=5",
-          "publishedAt": "2026-12-09T15:22:00Z"
-        },
-        {
-          "title": "Boeing set to issue layoff notices as wing delays slow 737 production",
-          "publisher": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2VCTUVSYzd6N3BFdEl0NEdoSlBBTzVDV3B0MkFCZ3JVZGtnWl93S3h3SnFoNmZ2eTYwdmFBX3ZzNDRJazNVQlRyNk52YlI5OS1SQ1dGdmF4aDNCd1dJejZJVUpCSkhET0ljUU9fSnNLc3J5a1ZDeE0tMGJYWl9NSFl3TmRjc1FfTFJKSDhCTkJkOUpPZDlIQjRJZzlQTGpYU1U4b2d0LXdaeWxVZkFF?oc=5",
-          "publishedAt": "2026-12-09T15:17:58Z"
+          "title": "Boeing sacks 478 Washington workers in first layoff round",
+          "publisher": "Lynnwood Times",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xWHB1Nk9RQjZmbFg0WEFpQjJUdTdOQnJhVTkwelZDcXZGR3VLLWFQLVlCaU9xTWJ1R1JabHRBT29lQUszdWpWZnotNEF5MVUwVXMzdjM0RW1YMTBzNHlpTw?oc=5",
+          "publishedAt": "2026-12-10T14:00:26Z"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
-      "newsAttemptedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
+      "newsAttemptedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -5209,15 +5163,57 @@
       },
       "news": [
         {
+          "title": "Autodesk (ADSK) Stock Chart & Technical Analysis",
+          "publisher": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50Qlp2YlNncXhYRmdTd0JVLTJvTzRQR1Bwa3VMdDJwUUxKZ2trN2dpNFczUmFsdUpoaklzcjNTSWJqTmo0VXVfT2tkNDgyRW1M?oc=5",
+          "publishedAt": "2026-12-10T23:41:32Z"
+        },
+        {
+          "title": "Autodesk Inc. stock underperforms Thursday when compared to competitors",
+          "publisher": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdWdyT2plMUFQakVlNTlxbXkzMUwtQl9ZT1l1Z3kzZ3haV1U4VEMzX0lDVFl5eW82empGQ1JzakxUNEdOTzVCWkVnOXJ1OEZPYmZsX3R5b0JLalVOVko1TnVsaDJXZ1hlMkhzcUpfVWZrYkVzUHlVblVhMU1pVXNrYW1iMmpWeWRQQ2VjQXVBR2VtTHVWdjNXcUoxVjVyOGRXYUppdHIyWDRCaEtwTGVKTUpGUmxxS0lSZTNvelFOZVBaYndhN2R6R1UwVHVTYllvS1N0UkMyOFQ4Z3dWeVVTdklB?oc=5",
+          "publishedAt": "2026-12-10T21:50:00Z"
+        },
+        {
+          "title": "Autodesk makes Essentials version of Forma better for small firms",
+          "publisher": "Architosh",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaE8ydzMyeXRYTDBldlkxTkM2VlpaWkNFT0FyNC1ndEpCbFQtZzdqNVk4YmVDRkhEb05XQVAyWjFTRFU5ZUx4NkxHUThNZGhjcTA1dXhOelAzelBpZklIYkQ2T3F1T3RSQ0kyNWRkRTB0QlBOd0tMMXJuOG5HMEhrUjBXVWZ0SHhlcVFJNGd4R0tYUmVKcTgxcFVsTXE?oc=5",
+          "publishedAt": "2026-12-10T19:57:46Z"
+        },
+        {
+          "title": "Autodesk expands access to Forma Data Management Essentials",
+          "publisher": "Autodesk News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemtoNlMyODZia3NVNm5fR08xU2dLYjFGN0xYRFAtdV96MF9BS0JHY1FXNEVqeXhpa2JfWDB4RDgxUzltZEVsenF1S0sydmtTNHQ5UV9fWWR1U3FneTc0SXNTclQwWlpQWW83dGluMEF4VWwxOHQ5d3dEbmdzQU9Sc05YRHVBLVFwdkh3bkY4Tm9ZcHgyTGxqMTNQXzBlYzlwTEhQV1c5QTE0WlpCY25r?oc=5",
+          "publishedAt": "2026-12-10T15:05:52Z"
+        },
+        {
+          "title": "The early design paradox: Why performance information must move earlier",
+          "publisher": "Autodesk",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVZTdVNKbzZmaXpYdnlobmNadFBPVnV2T0R0V25LZ0JUdmZJbkpPM09CeVMtQzIzMktULTR1VndEdlh4SWdSMFJuMEtVSXUtUjNvTnBYZE1CVlBkc01saDRlXzA2VzJuQk9KUzJtM09uajdubm9HVGM2WndGYlFKMlp3YVZOYjUtT2JhekYzQzAyZlcwZnUzNUUwOXVhb05icWtJdHR4cmZvRU5LaUk2VkpjWEppa3M2VkUzNg?oc=5",
+          "publishedAt": "2026-12-10T07:34:12Z"
+        },
+        {
           "title": "Autodesk at Barclays tech conference: ai push and growth plan By Investing.com",
-          "publisher": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaS1ISnA0NkZIbVVhZzhXX25tcVMxTFhmZElaX2Q2MVhPQzlnbk9hNlRUdE1BQTNRQTFLd1dWbmlvcHkwbGc0YnZvdWo0ZXI4LUZ1TFNuNnZTRnNEM2NtRk1SMzloWjNVdjhDRlo5eGhJV0tEZm14RWI1MG5SUXp4RUJfVEFMQmY3R1J2M0VUeFNwSDlHb2NoblJSTHVVWFVKUUJfSGc4S0JfazIzYXRrZHlSSGoxRXhibHlOZWd3?oc=5",
-          "publishedAt": "2026-12-09T22:06:00Z"
+          "publisher": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkx4SkJ6X2V2NnFha0tvenVsc3Q4bkZTR2syYS1LbG5OdlhzRVJfdjhLY3dhRTVuekZ2TWpkMHZzZm8xNVNmSnN5TmNZQU81Y2xnWkNpUGd4eHFURXZEZWV2ZTI5enBVYjdhMzJpRkVYcWpLRDZhNVdXZzgzWGNkVmdNaHNaNW5nV19Oa3VXZWthRTVNOW80TG5kUkZkT3lWbTl5UzdvNGJpMVFBMW44b3IwbG9GRGFJcTJ3VWdB?oc=5",
+          "publishedAt": "2026-12-09T22:21:02Z"
+        },
+        {
+          "title": "Autodesk Inc. stock outperforms competitors despite losses on the day",
+          "publisher": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFRlQ3AxUF9CcHJFeTR3WktSUTlnTjhxOFROZGFjWUVXaFhBMlBWYnNBRWpzcFRqaEY3Z3FqUDRCUDdUSnNILXlTZjNhS3RJWk9NcktmeG9aLXZRcnN0VHA2alk3cEU5cVB6Q2NNMHhjWV9KRXhOeXB2MUtvMlBCdEZzY2VrdzZvaG5PaFFxTFNGS0N1RVlEWUE0alZXTGY2amkzRUVOa2NPSXJWRVk4R21oZE9iVWF0ejNtYmVtMFhUcEdCcWVz?oc=5",
+          "publishedAt": "2026-12-09T21:51:00Z"
+        },
+        {
+          "title": "HP unveiled AI workstations, Autodesk Fusion in...",
+          "publisher": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udmxTZHJfVXZQa0NzT3hJTEtudWFBTEV4TEFQS0F2dEhyZExsWW5xa3lCSmRwdnJlSUxubXNsSmlSaFJvRHJ6bDY1WjloaUZYWXllX3ZBWmVhQnBvWXo2UHZSY2FuMGVDcWJCYzRfNFlmbHpUYzZNaktoRnhTRVE?oc=5",
+          "publishedAt": "2026-12-09T19:05:53Z"
         },
         {
           "title": "Autodesk Stock: Is ADSK Underperforming the Technology Sector?",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTJKcWtBUlctbDA2aTR2ZzlpNWlPV3l4aVpUWDhfb3ljTS00X3JmdDJ2Q2I4ZndnOHNoeE4tS2owMEJoOXhaTmJ6N2dCRVIwZUxuMnFaaHl6TGVYdnlUMmp3RHNzUFFUNURtTEtMejJwb3lTVGZHaHhTUUNsUHRqN3Z6em4xcVAzTWpLQzZrbEluWUY0VF9pRTl4bjgzR01kcExLeHdvdlJfQUxuSzJXdA?oc=5",
+          "publisher": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUpKTkNIU2lwd01yUndmTGN1eVJxbzhLeTRJbTVEQnNSem1qRTRHRmtfTHMwLWhINWxYbkV5VVF1LTdWUFJUMDcyRS00QlVUT0VGamJ6a3BGOFdyeFJQZEhNZFdIQktFTkNEVzdvRnJvVHVjUnhfc0V2MTczeWxhYWZReFoydmRVMTYzM2pBVmFTcFh5VjlnYjc4VGNObEFNdWtNODVWdw?oc=5",
           "publishedAt": "2026-12-09T13:28:37Z"
         },
         {
@@ -5263,10 +5259,10 @@
           "publishedAt": "2026-12-09T01:42:25Z"
         },
         {
-          "title": "Autodesk Inc (ADSK) Stock Price and Data",
-          "publisher": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdXVWbU9fenJGZDZXVFpxdnp3U3lLWGxFZ2daSjRfZ21PeFJ6bkRMSHQ3a1ZnenY3d3FzYjJ3enAxWmZlNXdUUlFsVU84cW1kODQyb0NnelcxM0tZLVVfRFQ1UzRmT3o0?oc=5",
-          "publishedAt": "2026-12-08T20:18:03Z"
+          "title": "Autodesk (NASDAQ:ADSK) Raises Billings And Revenue Guidance After Strong Quarter",
+          "publisher": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcm03X0xCWHJaZFZUcE5CWDVwbnhUam1Sa29MWUVHWm55MC0wdHJtWUpHaFRWM204bWpENFpkVGFPaVd5cS1hUkU3WUZmbDk0WGhUTGxlN2FzUFJQVmV2VHhQa3NmTGktZ0dXbTMzYUE5emw4TmsxaktyTkFNZ1hYa2NvQjBNZHdENnZ2S1dRbFg2MUVOclRXM09ya2syUkdVQ0FEY0hiYjg2SE1CaXZKZndUZElTaW44S1lB?oc=5",
+          "publishedAt": "2026-12-08T17:26:00Z"
         },
         {
           "title": "Your Bottlenecks Are Showing: 10 Lessons from Thousands of Product Design & Development Companies",
@@ -5281,50 +5277,14 @@
           "publishedAt": "2026-12-08T15:03:10Z"
         },
         {
-          "title": "What Does A Construction Slowdown Actually Cost Autodesk Stock?",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWlWYUJRVHRSbTJjSFRrdl90SktUTVpsTWFnTUdvTERNeDU2NEhyR2k3bVVvbE1qYTIxR05NQ1BpNVFsbFZBQTIzQm5fcFgtUkhLWlQ2WFJvdWJ2UDFyWTVmTEdVQkNzRHVIZTdXSHV2dG9MZU5NQzBORk95Unc1bk9hYTllbFFzNk9xQVZFZjV1QXpIMWtwSTBtZThOUkJ2elVMZ1RNWmk?oc=5",
-          "publishedAt": "2026-12-08T12:21:59Z"
-        },
-        {
-          "title": "Vermland designs modular flat-pack cabinetry system using Autodesk Fusion",
-          "publisher": "Dezeen",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenNRU00zVnhoWGlMR2NseUdHcndoajMyYTc5cWQwM2pCSDVMdnF0UGtTWHRkNF9RSHdTZHVTVjFRTGZ3TjJtaUdtWkFWNlFjV21lT3JyNFNDQ2dxSmN5Vl9YWnVqbVRrMWVZNW9JenZtaWc1NXVhdjF2LTFyYjlIeFVKZFlBVk05NXZoY2dGbw?oc=5",
-          "publishedAt": "2026-12-08T05:00:00Z"
-        },
-        {
-          "title": "Autodesk (ADSK) Earnings And Guidance Put Fair Value Back In Focus",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3NBSFJCdXAwb2ZtYzdpM2FLUW5LVDc4dTh0ZUM3OXJMQjZ4WEg1Uk9OSWVzNEZheTJyMXl4TVdQWmVYTTQ4c1ZhdFlmWi1rQmxrQi1oYThjVXdIbVNRbkh1WUtVOWpZNGNQb3hDU3ZrVHhtYlRoUS1pRF9KLVlCNm5Uam1yVWI2UnN0TnBoVkcyb1RqVnp2aWhYcVliS2wzcm5JX05XeWlNZFZNMHZ0ajdUMl9SVktYREtzSTZwNnJsbnJ1SFHSAcsBQVVfeXFMTVhvVzhQMjhsWV91ZVBrNTlCUHQ4N3hXbWc1UWJnYkJ4NmZ3VUd4WmJvcDNVVzUwWm15bWJDNWlKRWRET3ZZSzNJcUZLVzRFWkhnY0dmTk8teTgyY1Nsc3FfRjlLRENOdzhNQlhPQU5oSTRsWTVxVGYzRXM2STkzTUhWbXlERDZua0hzUk90aVAyWEhsRlJzRXpVNGliSmlTejFLc0lHNUFMNFJkbnVOcjNYNV8wbm05QmxRYTU4OTdGWXpGNldqNjE5SDQ?oc=5",
-          "publishedAt": "2026-12-08T01:09:52Z"
-        },
-        {
-          "title": "Autodesk Inc. stock outperforms competitors despite losses on the day",
-          "publisher": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcWpjY1poazg2eXIyQlN4b2d4b2VXUTZ3aVR0alVTVC1pS21PdFR4NWxSTWVXa1g1Um5yY084M3pqOFRzeEtBTUFxZkhrWTI3RTJoZ1VIWXhXd3lPYVhNSC1MNGxmNjRpZ0tCbV9XazREUTB4OHVJUjNNYTh4ZXN4cHgtQ2QyZjIxTHZFQzhWNzFZZl92RUN5Y1g0anl6M3F6clhlVUs0b3dqOTRwN0RlcjFxUTNhRWFVY0FYN1pkR1p5RlU3dE5r?oc=5",
-          "publishedAt": "2026-12-07T21:51:00Z"
-        },
-        {
-          "title": "Autodesk (NASDAQ:ADSK) Lifts Full-Year Revenue Guidance After Strong Quarter",
-          "publisher": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlAxVU1JOEhsYWJXSE1oYWdzSHhBM0E3TDNiTkRYM2M1RUxSTUxCbS11QjFsNUdMVS1YMEE2QXFBMVpiNExqYzVwWmNhT2VqZUNaWlAtdEltQkVqNmFtOGFzMEViN0hGbXROZG1JWjI2T1Jod1MyazM4c0l3dFRlemZCaW53Vm1XZXN2ektsdzNYVG5QWnh1Nzg4cVg3NEg3QTVYOWVqazhsUUUxUWZPUWRwWXJ6N05vN0ZF?oc=5",
-          "publishedAt": "2026-12-07T19:50:00Z"
-        },
-        {
-          "title": "5 Big Funds Bought Autodesk Last Quarter, While 5 Sold. Who’s Right?",
-          "publisher": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFNFZFpRTlZoRFJRbFFUdHljNm9YY2QybTRUaWRHN3JuN0VzVFhmVUVDakNUZF8zQXdzUHFMNE9JTG85LVdqVzlTMzlhampldGltd1RuVkZRTVZsb2wxZjhfXzJDa1cwSVVza2F1UzZnaDhhbld2Mk9QaUdaVkdvXzJITEFZaFRjMURxR0N6NFoyeDd6?oc=5",
-          "publishedAt": "2026-12-07T17:07:18Z"
-        },
-        {
-          "title": "Piave Servizi's water digital twin and how it integrates InfoWorks software with Idrostudi’s iWg platform",
-          "publisher": "Autodesk",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNE8zZENBTVMtc0FWbG9yQVAxZ3BBYkg5bW9zYUxRaWptcjVDSlpGeUtxWE1UUVl1dmVYb3hpY1hvZnhhVGsxR2Y4bmNPdjEyWDRCWmFmd2ZiVGs4RGs1aTlGcmxmWTRDYldXaFA3MVdyNmtZeWZFMUZMb1JWeExMcmlVZzQ2dWc1TV9XOHVRTWRTY3lJ?oc=5",
-          "publishedAt": "2026-12-07T11:30:26Z"
+          "title": "S&P 500 Premarket Gainers on Dec. 8, 2026: Cognizant, Zebra Technologies and Autodesk Lead",
+          "publisher": "ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR0lOc1N0RjU4Y211T2RyclhXRVN6ek50ZU5OQmo0THZIUGpLd25xSlM0ZjhxVkViNC1wVTVSc1B4bWozeUhRTDB4WUpLbXp3ZEYzQllWZ09zOUhlVUZ0OHBka25zb2RFMXVQZzQySk8tV0JpMWVSWll6aURYMUd5Vnpmd2V4Um9odVhKN2RVSkN2NTZlZWVrNlNFT0owdDVRQmItUEhUQWw1Q0p3NXhfMFVqYWlyV1pzalBpZ1dkcVFDaUZWZzYxWWF2eUc0R2dhejJrUQ?oc=5",
+          "publishedAt": "2026-12-08T13:35:54Z"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
-      "newsAttemptedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
+      "newsAttemptedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -5367,6 +5327,138 @@
       },
       "news": [
         {
+          "title": "Alcoa Subsidiaries Start Cash Purchase of 4.125% Notes Due 2029",
+          "publisher": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSQi00el80TERkZ1VBMk00WnI5MHVLRl9SZU5MOUhSYzZaZFFDQzVjUDZZd1dsMndWRGhYR3ItdlNQVjdVZWJ0UEpzWUp2eENyR0FDV0VFSjI?oc=5",
+          "publishedAt": "2026-12-11T00:30:00Z"
+        },
+        {
+          "title": "Alcoa Units Launch Tender Offers to Repurchase Senior Notes",
+          "publisher": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVlrYVl4UzJUcU9pQUpWcWZfZDJhcXhXYU5FQmVjLUJzNWNacDkxQ1N5b2VNTmc4LWttbzNXMlI2QVdobjlCVW5wQV9BaDJETTVwWHNYWXpUamloM1JuNnFibkxlSy1iamQwZUE3UVkzR1p5WlhFZllhZkd4WXpOS1dyVnhGVllyaThsUVE2b3gyMlJscmxnVURCWDM4MlltZHY1S3BwbU9wMW9JV1dHOU9n?oc=5",
+          "publishedAt": "2026-12-10T23:19:13Z"
+        },
+        {
+          "title": "Alcoa Corporation (AA) Stock Price, News, Quote & History",
+          "publisher": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05MjhuVUo3bWtjanM2S2wyNERsTmJBaW02MHM5d3U0STllQUh3RTZVMkdHenRZTkdkNEtNR2prYjBlUG1IV2V3c3NwOFpDemM?oc=5",
+          "publishedAt": "2026-12-10T21:42:31Z"
+        },
+        {
+          "title": "Alcoa stock rating upgraded by Morgan Stanley on selloff, alumina outlook",
+          "publisher": "Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RWVVJEbzNNcmdMV3Jzd1V4UzMxaVRjMHFlZ25VVXlNZGNWbkJYQWtkc1h1R3o3aGZEMlpjdE5PMjRDNmdMbllwTTdMRkkyU0pFZnNwbGlRRDBCT1VlRVEyUXFMWk9DaVZadFlBM1E0azFwWEx4dkVRSmV3dWVXSnBuamxhTUJvelpsMXBEbDhiVkVrNjlTQ2x0V0xtcWdTT3g5eTFNYXJLVHdBNHE4d0VHU3BJYlpPY29rOEZjeFM5NnFtOHBiTGkyZjVJUQ?oc=5",
+          "publishedAt": "2026-12-10T17:51:21Z"
+        },
+        {
+          "title": "Alcoa's Hillside takeover faces job protection and investment conditions",
+          "publisher": "AL Circle",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVdMLXFNME5RcXJQX3NUZ2taNHBxbkhBeHJmSkNVNFBaaUZxR2lOOTdXRTJhUzNzcWc0aDg2Z1lPMEg5Nzc3RzZFamVfSmtNNVZSdW1mRWlWUHVfNzZuaUoyQ0FVOEU5NFlqWlROd3JuNGZKZlZ3MDUzUlNPSDNoZ1V3ZDB0ZFhRTFdxSGpFbExnSUdZbWdBMmU1WG9zU2pmVE5XVVlQZ08teS1zZlE?oc=5",
+          "publishedAt": "2026-12-10T16:30:00Z"
+        },
+        {
+          "title": "Alcoa Corporation Subsidiaries Commence Cash Tender Offers for Up to US$250,000,000 of Senior Notes",
+          "publisher": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDI4WUVWMm92Q0pFS0ZBaUFiZGs4bTlTdnpzdWotTFkyZkRfNm8zUXhralZJX2FsejBKOG9zZm1VNHlicmhHQ09kZW9pOFpOY1JVdldNTW43X1pKb29BQ05ZYzRCNjItM2lPM2R4QUtaODZBcG5jQkZIVGVRblVyVldpX2tRaW9manF2OHlrUk9pN3h6QV9oaS12aGs2LVNZeG1vNnlkeEl6Q201V0ZreXpuVTlaMlk?oc=5",
+          "publishedAt": "2026-12-10T15:08:00Z"
+        },
+        {
+          "title": "Alcoa subsidiaries to purchase outstanding senior notes for cash",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMkJ6XzEtb3R0MG4xczByM1pXYmlwZG8wYTFYTl9CbDRZNWw5Xzctc050NTkxa0I1VUphNFNRcDFlQlI1cklxbDBXQzVxdlhZMGF2dnpHV2N5M3drYlp5QWh0MHFoQ0daWVlwbm5JZ0YwTHpBak9wYzdwNDJfM0E4NFdLT2tRNXZicmw2bWFQNXJsOFJlTnFiRDhfZkIxRTRJVlVtU0o0UV9la2tVQkRpMVQtUm5wTTJmUFowTnNxTUtUbjFIQlE?oc=5",
+          "publishedAt": "2026-12-10T14:20:06Z"
+        },
+        {
+          "title": "Form 8K Alcoa Corp For: 10 December By Investing.com",
+          "publisher": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFRRdVhudFhWTmdyeXN1aFZfQ2g3d3BKUVpWZm0xTzB2LVJhTHEtanZERUFGNDM2TkdQSXlPWkQ5OVpjLTM5eEEwYXdtLUpYM0NuYUlPWWtiMkhWUTUwcEZlQVJtUU92YnpBWk81ZjRXNUdqSVdNakEwY21xcnFTbWFucHpoSF9FVGdhbjdyMUJVcGNmSEFOSUxsNA?oc=5",
+          "publishedAt": "2026-12-10T13:57:30Z"
+        },
+        {
+          "title": "Alcoa Launches Tender Offers for 2029 and 2030 Senior Notes",
+          "publisher": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzVIQnM1dzZzOVJZN081bHJGdktSWVgyTmlFSWwzUS1fN1BGLUxTOUg3ZWNfbDRndURJbVVmRW9ERXFBTkg1U2FkeGpHa2hNcGxUa3czcDVmVnEzMGc4VWp0RG5mYmVCcm5ESUZrTzNXNXBrTHVUSDRCUl8xUllkaHlHRXhHMldpWE5hQXllSThzMXk3dW5sWFpuYzk3R1k?oc=5",
+          "publishedAt": "2026-12-10T13:56:47Z"
+        },
+        {
+          "title": "AA: Alcoa Corporation filed SEC Form 8-K: Other Events, Financial Statements and Exhibits",
+          "publisher": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2t4S3NQSlNCMWxkMGlLcFBJM2p3R3BiMHI5ZHItRE5tUUU3M054RVpCN1NkVWFIS2lFN01NTFpXSGg0dnNJZzdMdXlwd0tiSHJNRjZqNG02VVhabHQwSUJ6dmd4NkpQNWtCNWU1R1ZHTUh3Q1BWaUF2TFhlNzR3RFBCZmNCNUVKQVRFTGFGUnNQZGFJMVozaEpPc0hQSVdNUkZKMW9jcnFFa3NmNldrWkZsaw?oc=5",
+          "publishedAt": "2026-12-10T13:51:40Z"
+        },
+        {
+          "title": "Alcoa Nederland Holding B.V. and Alumina Pty Ltd Commence Cash Tender Offers for Senior Unsecured Notes with Aggregate Tender Cap of USD 250 Million and 2030 Cap of USD 50 Million",
+          "publisher": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcG1OaFkyYXdkY1BNai10NGctMEFRYnZaamNxLUhuMHgwNGMxMTZyaEU0ZG40RzNXRFVDVXNmODZUM2ViMmFpSkFUOHpTMjJCQnFtOVg2QVcyVTdLRHhscUtjN1c5SHlCU3hnS19QaXhpR1RRUDducW00VjRGcy1SR3l1Sy1ieFlZOVBpX0R1NnlSdTFwVy1iNmNJY1NOZDdvaWZwMDFUVHY1Q0diSnVCTkUwVXpPM3pYY2x6a1dxblY3bmV5S3haVHI0UUNweG5hWFhGdHpUOFZfM1cyX2JvVEdQSmFyeFE?oc=5",
+          "publishedAt": "2026-12-10T13:40:00Z"
+        },
+        {
+          "title": "Alcoa Corporation (AA) Offers Up to $250.0M to Repurchase Notes",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJuWi1odzh4NEtPWm90YVd1MEZXWXh0bV9BMmZpWVhUQ0tVTFNudjdpT0JXTnMxYzhDZ3VoMWFxbF9UZGExOFloSXE0VE5FSmdpM2FzenV4OHhIZWJIczM1U0ItTUV0X2JDOEQ0Y29PQ2Nsdzg4NUkwUlRIVEpnM0tHZVJIWms1bXZRZ2V0cUR6UlBZS0haRUxoR0Zlb3hkNUJXSVVoTGd2b1ZZdnVjRnRBdGtFRVBtWmZISnJMOA?oc=5",
+          "publishedAt": "2026-12-10T13:40:00Z"
+        },
+        {
+          "title": "Announcement by Alcoa Corporation of Offers to Purchase for Cash Certain Outstanding Securities Listed Below",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWW1YaTQzUk90Z2Fua2JTaWdQelVvUmVka2ZHRHZLUjlZVkFLa1JJRlFVRUtScmVSb0ItQXZ0UEl1MUg0SlpKNXpZVnBUOUk2bzhCVjJ2WVJBck9xdG0yYWxSS1c1X1BNeWdyZEJQdHFpR0Jad1FpMVRaMTFLakFJMlJLajFMaFRpU0JYOHNwRjdaSjRNNUlnNENwT1YwNDg2RXlQcWR2NV8tbmVyeTlwXw?oc=5",
+          "publishedAt": "2026-12-10T13:40:00Z"
+        },
+        {
+          "title": "Alcoa (NYSE:AA) Upgraded at Morgan Stanley",
+          "publisher": "MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmEzZ1htRWtkZ2VkcEg3VVd4YmJzQlBfYlNHYjVvTjhLLUkzbXI5dk5hSWVLTzFPNnhSYkZVZXZqQXB5X2dvUGxEaFN6cENNYW9IU1VsclFDSkZLdnpKQWI5d0RxMFFDSzRKa3RYakhzTTRIU1pJaGE5QTdVa3hlVDNNZTh4SGxnRUFqNmNsbjY4Smc2SG9OTnZKelBXUHdldllfMw?oc=5",
+          "publishedAt": "2026-12-10T13:10:40Z"
+        },
+        {
+          "title": "Alcoa upgraded by Morgan Stanley with a new price target",
+          "publisher": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWlLMGJ2c2YyWGFVVmxzcF91Yk5kT2FSTFpPaXJmWVdxbXlfYnRMSmFrNmZfOWtxWGY3NXhWSjlhazVWTy1CSUd3d1ppcHEtWS1ZWDR3TUFvRjdzYVZQdmFYRzF5R29TNDdwelZkVERWUFJGeTE3S2ppZ3Nka0pySnJaNUxiclhOVzhNOTFXeW50akVMMVhXTnRwbw?oc=5",
+          "publishedAt": "2026-12-10T12:31:56Z"
+        },
+        {
+          "title": "Alcoa (NYSE:AA) Stock Now Rated \"Hold\" by Sell-Side Analysts",
+          "publisher": "MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnMwQlBWOHExX0Q4UXlDQnBKOTBOcFFkNkZxU2tYTTFtMFZPTG5RbWIwYVVqSl9QV1hGa2pPUTJNbUpnSVA5dzRjNG1Ld0h3TV9uOFdKMGhQUnV2TnpKWDdyOGh5OXE1aTB3M3p3eWF0NlJVOVRRYWRhQWVKR1dBYXZsRjhGUTRQa01BcHY3eTZnb28tNDBSNElUenEyZTB6RGpQcUc4TWpybXZFdTFGMFVoUTFHVTFXb05Wbg?oc=5",
+          "publishedAt": "2026-12-10T11:46:23Z"
+        },
+        {
+          "title": "How is the South32 deal shaping Alcoa (ASX:AAI)?",
+          "publisher": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUE3MmNPalZsZFNQbHNPWUx3b2t4R3RpbjJmQUxaMldXZEl6MFVWMzA2X253Y1p6MXdPSnpMNTlIOE5CR2d5bXBKdF8yMGt4TV9aVG5zU3NHLVEtRDdvNFRvZmZtLXBwSk95cHZNT1ZjdkY2WXVUY2lYZTh5Sm9FU1M2eTNibGdyb3dGYlpRZF82MVE?oc=5",
+          "publishedAt": "2026-12-10T10:38:00Z"
+        },
+        {
+          "title": "Alcoa’s Hillside Aluminium deal clears SA competition hurdle",
+          "publisher": "thenational.co.za",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFhYd2tTM2ZIcU1rbzNOd1dCTWo2QkJyQ2NhZTZrYUN5TThCNmVKWFZwWFdJZmQtNjBiV1ZkOGlBQ0RWSG5wdTQxMG9fRzh6ZWphU2k1VVdFRVVCcmJRSndSczZIVWVMWnZNTkY0YUtVTnZFdWY1VXNHSzNYMkdaUjcyVXlqcGVkOWxqWEo0SHp5cmpwYXYyNE1GVndsLUkybFFHZm93?oc=5",
+          "publishedAt": "2026-12-10T09:30:00Z"
+        },
+        {
+          "title": "South Africa’s Competition Commission backs Alcoa acquisition of South32’s local aluminum units",
+          "publisher": "Yieh Corp.",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX3VUdWQzTFc0ek5hQ21pZnRmc2VtazlhNmFpemsyZnktRTR5Zkk3MWgxdWxzQmpYSmpNOGstc3Q3cnoybEtmaGg4QlFwM2M5VHhQd3ZaWkJnS2tWSllPOElrczJOUWJTdnBfZmVVZnhPRUlLNTlnSWJRQ000VWtmVzl0d25RcEdOM2l2VWRkZExEMjc5cVJtVUJBYkl5Ny1nRDdHLThiTTl5SWhCR2hIaUxXQjItTGdWRjB4RG96ZWhGbVE?oc=5",
+          "publishedAt": "2026-12-10T09:04:40Z"
+        },
+        {
+          "title": "Alcoa–South32 deal gains South African backing on job terms",
+          "publisher": "Mining.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGpJNVFVRG1BU2loRHJ0YnR2a2o1VkVsZW54UVV0MEFzbFFoZmdSVkx4SUhXdFhHVTZyZERoQXktUTE4UXQ2TU9YX2tkVFEyd3E0VlVMYzJ2UktNVTdKZFNILUh3SjNTZ2ZUYTBYNmFaZEtwajhvM0JQYlNnY0lwM2lhanlEalg3OEE?oc=5",
+          "publishedAt": "2026-12-10T08:33:00Z"
+        },
+        {
+          "title": "Alcoa Corporation Stock 12‑Month Price Target Cut to $54.24, Implies 49% Upside",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd0FINjd2RGdxNW9iM3NRb1RreVI2NS0tdkRMbVBGSEhoUElwa2szUXFtdUpMVWFmNUpJWnpJYUNmTngwMHVhdjl2TEk4Y2xPbDQ3U3hXQVY2Y3g4RnV5ZXdIZXZXdDZtcjFoUFRZYTRPNEN2X2s0TWY1RHVPUFFBUGs2dlJBcVR5bmg1d1QwR21FRXdGNjNVOXJYZW1rNmtmbkRTWEVsRTJBdHVZQ19UbTBzcUNfN0l1QzhCck5Zdk5nbm8zMm1oMUYyV2V2Ym9EbmxaWA?oc=5",
+          "publishedAt": "2026-12-10T07:20:00Z"
+        },
+        {
+          "title": "Alcoa Corporation: 12-Monats-Kursziel auf $54,24 gesenkt, Aufwärtspotenzial von 49%",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbTktN3RzMlpRQ0pnOXY2bnNHdHplOS1mYjM3dFR4dzdDeVZXeTRhQWM1QUVTZ0RaUDBFWkFkXzhyTWhjNG41dVFzQ09ldXdwbFBEWmhIdEl4dUNZRzZGRE84cUY3ZFdHOGFNRHln?oc=5",
+          "publishedAt": "2026-12-10T07:20:00Z"
+        },
+        {
           "title": "Alcoa (NYSE:AA) Advances Aluminium Restarts Amid Stronger Results",
           "publisher": "Kalkine Media",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRualFobUVOaWlhMXFpUi1oaUJEdHR6dlBHdXRRaWNjWGZUWVdpT291MWI3RkRLTXh3Y3dLNENFWU9lYXRUNGEwWXQtMmdpbElEV1NEbzF2SmZZUklhNktWLWNPcnFYOVlBSXY0QXlIcExXQzdhRXE3SlZsYmNJWUczTWpGSTV1Zl9Zc2RUUlZsWjd1b29UX2c0aEhUY25rOUZ6M09xV1VDbjF5N0JLZFc?oc=5",
@@ -5383,46 +5475,10 @@
           "publisher": "Engineering News",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUVBiamdOUmh3ZHk4Ti1LdENSdVJodDdtOTZDQnVRMmVpSHMtbVJHQkRKWlBkRFctUHc5a2R2cDNlREU4aUx2Ul9IbHJ1Yzd3eFVVRFFKZ0ZnanMzaHBKRHcwM1hUak5RNkR5UEdSaXUzN2N6ZllyVzNheEMtdW9LX2JQQUhfNG5nN0FJd3lYOUJfV1MwRHRYS0MtTDhPZjdEaVo2Z1FzeGwtdVVFMWRSTDNhUjBYSWxmY3g5UlhfbUxrU09JdHFpN1RSRmVCVHV5bFJQMngzS2hWZTF2aks2enNR?oc=5",
           "publishedAt": "2026-12-09T14:54:00Z"
-        },
-        {
-          "title": "Competition Commission Approves Alcoa's Purchase of South32 Aluminium Operations",
-          "publisher": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnpJak1aY1FvX0J3MjhHb0psRGVPT2NPdExFMnFxb1lRZUFtNnJSMXRxLW91N1BmMHRiTFRBam03SHNRc0VnZ0pYQTVUWDhTRFNHenNCdEl6aTdDanNXYnF4OTZ5Nkl0Y3JGRlN0SGpxS3c4aHgycVd6VUhuVzk0MkpWdi00MXduWnQ0M3BxWmp5MzBxZVhZ?oc=5",
-          "publishedAt": "2026-12-09T14:43:00Z"
-        },
-        {
-          "title": "Alcoa (AA)'s True Worth: A Complete Analysis of Its Market Value",
-          "publisher": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWk4VFBNZ0NGQVByaUxDUUlWSjRiWmVaLWlfZ01GTFBvYVhWeGdGcWNEZ3luNDMzdjQxQVIxSnBlRlRYeko0Q19CcTBfd04wRW96VGZKTGNweE9vcU5hZWFveElWWlJVVml6MzZXU3FNa1dFUEgxMTN0d3FJLUptTlpKZE0xOEprUjdtQ2hpMl8wa0JNd1dWVHJhTFM2YmQw?oc=5",
-          "publishedAt": "2026-12-08T15:16:36Z"
-        },
-        {
-          "title": "Alcoa (AA) Stock May Be Undervalued As Earnings Power Comes Into Focus",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSEdKaHRpNEcySGhsNDFQMUtueTJGclN6NVJCMWVNZi1yRXFTeGFvNUFjUnJwM0pmS25YX0lZY1MwTC0xbnZQdTVvQlJtUEpSV1FWQzMwOGxQSUs2MElvRlRuYzM4QmJwOUYwOXF6Vm5xTGp2dWR0VjhzMGZ6TldJemEtVE5MZUhXRW5FOTd5UHpCRUt6YkhackVidUVuQTRYRUlmYVQtTkNtZ3pIemZORXpsZTg5MXZqNEk4QWx30gHDAUFVX3lxTE4wLTFDamxndjJQWlRpX2JITlg4SFl3ejBGX0NRejVJTFFIZk56dE13QmNSTVdYNDFjLWE5V1d0TG1BZUVYSFJldUh2eHN2czFQbVp1X0pKRWVpZVhNNDExcG5rd1M4V0dSN3dReVFNV1VRWkUzRFkzd1p0NUw1em5ybDRSTngzdGwtcUFOakh4a0ozdC0xLVdsU1UzMjdneVdGZ0tLZHVrQjFSZWs3azd0OG5wdFJ1SlNiMVQ4MG9KX3k1OA?oc=5",
-          "publishedAt": "2026-12-08T01:10:28Z"
-        },
-        {
-          "title": "Can Alcoa Stock Hit $52?",
-          "publisher": "Trefis",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGtmbnNPYmRHXzVTVDk2N0xsMlVHU2V1eDJtdlFvVFJicC15ZkNRM1VaT3luVWVwY3Y0eWdyRnF0eWkzeHIxdzdwdFh2V1ktTy1RVTEzTXZhN0VfR3dnQ0ZIMC0xSkNPQk4xS3JnUHBNSGpnbnhWeHpZdHRHR0czTl9HdHFleUd1?oc=5",
-          "publishedAt": "2026-12-07T20:23:38Z"
-        },
-        {
-          "title": "Alcoa Corp. Company & People | AA.USD",
-          "publisher": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnlmVEp2N0h3RElRcE51enQ3cnI3WXE0NFRsc2IxWWZtY19vdXBDRkRJVEhudkRKX2JvTXdsYV8ySldxUmF0SzV5dXdjeF9YS052YWZLWUxpeEtBVlZiRnRPQ3lxYXlpT2hPR05LeDVsejVId3hzX0I2UHM4aUpaVHREdVJPUQ?oc=5",
-          "publishedAt": "2026-12-07T15:35:00Z"
-        },
-        {
-          "title": "Alcoa (ASX:AAI) Advances Acquisition Funding as Aluminium Production Expands",
-          "publisher": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTng0aWNPTk5tWFROUzBhY3djN2ExWjh6LWRRX1AzbU1vVFdOcmpLU2FkV3RWbGdWT3llUVFKR2pTamxueVlTY0xDTHlWb0NHRjJEOTEybTJlbEFFMXltZkRPdkxiUG1iYXdhN293MUlkUk5JZV94NWlBcVVDc1ljclNqbzVaLUxJVWg5SHpyWHE0b0RJV2VjR3huVzNUd2x5TDVjTVZHemFxR1FWR2dBSDhhZw?oc=5",
-          "publishedAt": "2026-12-07T11:51:00Z"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
-      "newsAttemptedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
+      "newsAttemptedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     },
     {
@@ -5447,10 +5503,70 @@
       },
       "news": [
         {
+          "title": "UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update",
+          "publisher": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWhteXpkX0tMTnRpcjNTRllGQzluaU4zaW5yVTVuRk54MVJWQVQ2QVZNYzNVSVRvZVdnQVRXcHFtTllNNkFwYU9rVFdfODZBZVBMUWxWVTh4bXFQeTNUVGJ5cUJpUWxfV2EtcTJxcm5hRTZYNzBqNENpZlUyVEEzQU04ZlcxZG0tYWc?oc=5",
+          "publishedAt": "2026-12-10T23:16:26Z"
+        },
+        {
+          "title": "State watchdog demands Blue Cross, UnitedHealthcare, UMass Memorial Health control spending",
+          "publisher": "The Boston Globe",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFJnSkZUVXJlRmRGSzdSTkRiaWdqU3k2cUR1TDJ5bnpmczdGZEJ6QU8yT2hmQ0MwYVowVHdzcFVFRmFleXhiMFVDSGhWYmVzOXlZZGtvNDUzZTkyWjJ2OXpEcUw4SjkzMW5EUTdHekYxcjVPSWVqb1JIMXNUbzhJS29KNVlLM1BlSzd4dVAwXzBKS09iakowdzd4d3hlWWU1OUFuTTQ4U2o5VmE1N3VZNEJpQTBHNXdYVV9SWHhJWjdwaHUwLWNaZ21ZeF9reVNOMUxGMQ?oc=5",
+          "publishedAt": "2026-12-10T22:55:22Z"
+        },
+        {
+          "title": "UnitedHealth Group (UNH) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "publisher": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2hsdWFKYS1XVFNhRW5uRWhxYXY5LXBfRlVmaFBlamdpcERySzhqc0E2cFpXUVVzRFVsdG9yX1JYSERqbmV2Vm1ud2pIOWlSUkJDUzZ5VWhOZEpQMnJJZzY2TlM5cjZoRGZLVFVkOG5MZGowN1F2S0RGdXNNMTZjaEdXb1lNWjZT?oc=5",
+          "publishedAt": "2026-12-10T21:50:05Z"
+        },
+        {
+          "title": "UnitedHealth Group Inc Stock (UNH) Moved Down by 3.11% on Dec 10: What Investors Need To Know",
+          "publisher": "TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeUVmeDVyYkdWSmJael96Z2pVLXZWQVNuZ2NhbVFvTHFTZG1IeDl1UDdxV3c4eEE3UXVLRUZwWjI5MjBOVnVzb1BTdWk0ZGtoRVVTY0RSdUdPX2RWWHNTN2NIeHNQQTNCcHpveW54RHFWS081ak5qa3NhMGMxMWlOY0xTV2tMdlRJLWc?oc=5",
+          "publishedAt": "2026-12-10T20:15:48Z"
+        },
+        {
+          "title": "UnitedHealth Group (NYSE:UNH) Wins A Key Round In Its Tennessee Pharmacy Fight",
+          "publisher": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWRJaVZERXpja083NDNmc2F6ekhFb1BuV2VJcGVyVmlOTWFWV1NCTXNwblJaVUdIRVBJQWJReE9INkpEZGd5UDVIWkQ5NWNHQXh6a0JPUWRVeWdJRFdIU0RZWWE4QXBYVHVob2FCQmpWNHdkd1E2MlZVUWQ3cjRnbzZxVUpCSFc5YWVNUTg0d3V2NkVRQkpscUlUX25WRzNwUjBKd1V0Q2l1d0JJRmJueVlGbzM3aEVTY0gtOTFB?oc=5",
+          "publishedAt": "2026-12-10T19:51:00Z"
+        },
+        {
+          "title": "Senator-Elect Abdul El-Sayed Says Every Dollar of UnitedHealthcare’s $4.1 Billion Quarterly Profit Was Paid for Someone’s Care",
+          "publisher": "Thought Catalog",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSXp2OW5vcmFTVEhXSU5hM1N6SDhZaWc2QzlSMHQ5OUprVEE1dHpyUTFXdzVlSzJDZUlONURraDdoeFA3WTBjc0hTclBJVEx0dzVtdHNaSUdRZkpqQ3p0M0NsOGRtUWI3eEctbXhkclJrcXVKa2NTRlJxVDNOcFQ2VVkxUlZqdTA1RXlsaUlUREgtdHNZX1QtcUlaV21MRWpKOVd3QXdkVFRrQXQxTmdNRXRJUTk3eU5LUGNFN1BNOUxGM1NyeWsxd2xDVDlVei1fWEtwRUE2ZzFtZkotRFlLTUdwRkt3eFZQbzl1clpUbkZPVkhJcmVzcVZUaGYycTBaNC1N?oc=5",
+          "publishedAt": "2026-12-10T19:01:58Z"
+        },
+        {
+          "title": "Why is UnitedHealth stock sliding today?",
+          "publisher": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWhSUWY5dEUwd3d5dE1ESlY2amdZWkNyWVI1cWF5SExrY0ZpUXRyLS0xeDhYeVQ5a0x3b3VpRUoxYkprN01ybUNmUnV3U3BpNVVrdTkxS2UxTlNyOG5rUGU2YkhkMzFwRUNJYkY4ay1HNmdoQWNWR2RvR3A0Y1ZVWENLZU5BVU5TWXBQLWFpX1I4QWFSMjVwNG1mQ3VYajAyS2d3?oc=5",
+          "publishedAt": "2026-12-10T15:23:50Z"
+        },
+        {
+          "title": "Is UnitedHealth Stock Cheap For A Reason?",
+          "publisher": "Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0p0Ym4tbFJCdFBzc010aU5XTktUb1czZ0dWYmdad2JEeFZBVVRmVTlWMHFBXzh5VHphZG1DbXZHOFlVV0VWRXVxRkJRY1hFTjA5dmk1TmRzQzFfOGEtcFNIbnYtTWpDNm1GdlBDbkZJZUU5c1p3SjRENVpndnB4SnhIT3Z0djhmU0RLRTF4RUc0cXdUWkFaMUd1WGNpR1kzNnc?oc=5",
+          "publishedAt": "2026-12-10T12:05:19Z"
+        },
+        {
+          "title": "Three desks a prior approval crosses, and UnitedHealth just cleared two of them",
+          "publisher": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVneFBkeUVmRnJrTjIwb0FqQlhpdnRiY2pMUU1XS3pHbERiY1Zyc1d4MTUzem9Mc0dyY1J5SEk3WWhOVGlEZFhMZGdQX2dURXZxakltVTUwcE5zdGk2U2JfYU9ENW5ERUhBaWttTTJGakVvWm5ESy1NZkRkVlU0LXloamZwZUlDWS11RzZNdHNfM1ljVHFDRjBzel9Ra2xDS183UzZ3VGZ5X1BwbGFuR0pCYVlwSThDRHdST01sUURIUQ?oc=5",
+          "publishedAt": "2026-12-10T04:01:25Z"
+        },
+        {
           "title": "UnitedHealth Group stock wins court hearing over Tennessee pharmacy law",
           "publisher": "ad-hoc-news.de",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1lfczBmVzNZbVNiSURoVEoteXN3SnJvTUJJWDI5WVlkbEZQd00yTUs2OEZCNU9pMkppRUIweGxDYlo2NkdCQk1ibmFNM1NDTDdvOEllOXBIenBxcFJlVUt1ZXhKZ3paNy1wMGwzNjUtRkFhMURrd3lxc1ZTN0lWb1JZZlVTWGJEdHFnb0w0VmxmZDBPcklYdmprbGZUZEFrTFBkc2hiUUtYaHhMZ1VSS1BnSXFIbXFVM25wZzlMakVRQVFPUTZiWkZjQ1hHWFE?oc=5",
           "publishedAt": "2026-12-09T16:18:38Z"
+        },
+        {
+          "title": "UnitedHealth’s top lawyer says AI will end the billable hour as self-represented lawsuits surge",
+          "publisher": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUJ3LTZpc3p4MTVQMWc2UzNoUTFfVk0tc3AtZ19DVC01R1JCejBxa0MxLTVVWW1qVV93dWJOV3BsSG1pMDlCZFJwN29NTFlRRU52VU5EczRWaTBmZTRndV81a3pBV2RUcGwyU1ZfZUJsUS1HcmRnSXhvcUZVVTc3NWRYMTZwSGNlMWZRY2c3RURSQzVKYXpyQ1RFdXYzZUVkcnNOMzExMDNrRVRB?oc=5",
+          "publishedAt": "2026-12-09T14:42:00Z"
         },
         {
           "title": "Is UnitedHealth Safer Or Riskier Than A Year Ago?",
@@ -5459,22 +5575,22 @@
           "publishedAt": "2026-12-09T14:08:00Z"
         },
         {
+          "title": "CalPERS drops its UnitedHealthcare Basic HMOs Jan. 1, 2027, so retiree households with one Medicare member and one non-Medicare member are moved to another carrier",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdzYwbkJ1b0VFSF9aaFlQX0NBTXVDUWlTak9WNDNqZVhWSzIxbXN1dFVMZlRjU043ckJMa0Rkd3dlSURZTFNrZl85bk5sbTliYzVRLXliSTZlcGNNSjNocF96eHJ5VlJJQlhpcTB5NzNIM0hvQmhvaHF0cWN4S21ISEtBLXctS1d0VVN2MjdNWTJ3cFJfZUdBcnFpeHR6Y3E0MUxGdmRDendhaXJGSlR4STBxVU13a204RDJKdVlWT3R2cFREUXRoZnR4NWV1ZklpazdIU0VlR1lfQm9xNklrWERSLVZWNFNlZjlaVWxrNTQxYlB5YVRNVkJNX3UxQnBMb1Nzaktsa1FHNHJnLXlpYVhVbmlFN3YzUXVhR1lBSEdlRGJwSHJ1RDBNVGZCTk9TdGs5VnRaaDIwaHlNWFZNdWc1ZEVCU3RiN01xSkxB?oc=5",
+          "publishedAt": "2026-12-09T11:48:53Z"
+        },
+        {
           "title": "How Sure Can You Be About Healthcare Payments? UnitedHealthcare Thinks It Can be \"Surest\"",
           "publisher": "MedCity News",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNU5HMVZiQlNabkpWd3N2LWRGUTFhSmZ0WS0yUTRxZ1Jfbm5veFR6T2dOdF9oZW15NXU3aERLaWsxaTI4T3Y2LUZ1ckdDbmluczdtN1RyT3hjZVpfbENnSGZhMTF3SVlZOUlBc1o3R3NXa09jclBVQml1ZkpwazhXaW51SzdWNmZMQmIxa005aGhSWXJBRVdOT3lLenVMUlVaT1pnSEx3dGZXbXNIWTdjeTZXczhvamNuNVlz?oc=5",
           "publishedAt": "2026-12-09T07:22:27Z"
         },
         {
-          "title": "Why Medicare Annual Enrollment is so Important with Southwest Medical – Optum Nevada",
-          "publisher": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcnhVRHpRM3ZqeUdGUGpXOWNoQ1pRSVVyazlOOVA0QjFQaHZWSjVhRjZFQWF3ZEU1eUFuRjBXbUtYNUZ6VjNRUXBLZWk2a1U0bmNkcjZfbnBEWHVyMC1DRUZ4SlBkMHVaUUIwQ3V2NzBsYWxxUVFHckRSUjd5WHZ0YzFxYmRWbDV2dnlMVVU3X1JqLXh6MTgzLVBn?oc=5",
-          "publishedAt": "2026-12-08T23:28:05Z"
-        },
-        {
           "title": "UnitedHealthcare Denied 17% of Medicare Advantage Prior Authorizations, and Roughly 2 in 3 Appealed Denials Were Overturned",
           "publisher": "NewsBreak: Local News & Alerts",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORmp1eTVyZk9JSWpkUjBGU1BHNUliTTdkN2tCeVlxY0VKc0JXZkt2RW1mbUI4bHM0ZnlLNndlZGw2VjhLdGpodDJBejRBSkxJU0pBbk1mVnBSbFk0aWtsUGFhd2dQTGNLUzJHa1ZwWkMzVUZaZ0o4bzZJb25HcGI2UkN2RjdERkV0RHp1d3FmWGtZRk92OU5Pc0FzTUJMcGtNOWNycWtiRDZHSEJKNW50cWczWFpYRmFobkN0X2FDSm5aWUUyR1lSTlRBa1FlT1ZhendDaFJwNHlvY2hqSUpla1N5TG1BNDVlbDJ1aDRvb3R0NHdJdlNfTjdZNU1DdkdTSmN5a1JzdGRaaXJLR3c4dXB5Vk1FZw?oc=5",
-          "publishedAt": "2026-12-08T20:29:46Z"
+          "publishedAt": "2026-12-08T20:46:47Z"
         },
         {
           "title": "UnitedHealth Group short interest falls 7.26% to 12.95 million shares",
@@ -5505,44 +5621,16 @@
           "publisher": "NewsBreak: Local News & Alerts",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOQk5KS3ZCdTR6WS0xN0g0ZGc2azNaaGdnYXlWQ3FNUzJFQTQ0bVZsM2NEX3pPTEhOU2pvOU80emYyLVJHQ0h2d3IybVV6T3d2ZWd6cWxEcnBDblNxTDl1RXNaQkExc1haaXJ3WWNMU1RTWk1TN3RTZkRDQ2huLUplS1d1OU5zd0FkcXNFWmhwNldCQXluY3AwOGNtNnIzRnprODA0YUtXbkQ3cVoxbF9WRUZEa3Q5UDFMWlczYzFiN0VtTk9JRXNRUWFybHhlWDNzV2pnd3d3OTBGbC1Day1GcXM3dTV1MjFvVkVreWFET09JTzBkT3h1Wms1YTZfZEQ3eWNwNlpTamk5emgtLU1rSVJYR19DTEVXZ3BKMXhvc0hMdEFtV3hFbGt3d0c1UllFOFhsaFhQR2lxZXBrQlUwU1RKejRfSUVjNUJaNGJpakk4SE14ZTgwMg?oc=5",
           "publishedAt": "2026-12-08T11:42:41Z"
-        },
-        {
-          "title": "UnitedHealthcare Will Limit Coverage Rule Changes to Twice a Year Starting in 2027, Giving 90 Days' Notice",
-          "publisher": "inkl",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmRXSlFuWTNSQnJCRmNyMmxmMlplR3A0ang4SlB4WXF5MTh2RmZxVVVWazRmYlVGNEhsdkNRX25TUllIdHpCbVJxWXUxdUg3R19xVGlNTTJOTW9pZW9uM0RQY09OMHE4b3lKcHY1em5TSG1XdXFfTVM0VXVZcHJaWm9zM2hPeF84YnlUdk1nY0RYZnVaa1FMSERzV3o5eHMybVAwaWo4blR1cms4U0FBZjFkTFg0d0RwdmRzMlRGZzZFTnRBd2h1QUhn?oc=5",
-          "publishedAt": "2026-12-07T14:19:17Z"
-        },
-        {
-          "title": "UnitedHealth Group (NYSE:UNH) - Stock Analysis",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QUlMyRHAwdExGNmtDZ05melVIZjdZVWpLTndKUW1mVmJwUENkcTlrREZhcmZaYVpyRlJXZVhvWFFNcTdQWUN5LTJpNFc3MmtxRFRWZUVGeWRNZGlSd2diaGRIdXNGWWtRSUltOTYtaWJmaEVuZEUzR2tB?oc=5",
-          "publishedAt": "2026-12-07T08:00:00Z"
-        },
-        {
-          "title": "Does Earnings Guidance Raise Change The Bull Case For UnitedHealth Group (UNH)?",
-          "publisher": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGZtdEhjNGhjV2Fqa3F5cDZLTTZuNUhDbnE5TS1hOERnVmpEZnFlclRad0tiSFZEY04zNUlBOVNCUGRJRUtTTnhaRXpITlgwNExxVmp3TW9aVm5OTEhkM2xMQVdlOGs5SEk4Ni1RNjhLZkFVNTEzNFUxVHRsLXBhSEpiclloNTc1a3d0LWEteWFHdWdNNUIxSmpyUWcwdTlGX05KUGtFWnVtZlFSSmtyZHFqRGlUVEdURHAtRTd2M0NfUERrVXNQd2FqZGdxdGsyU1E?oc=5",
-          "publishedAt": "2026-12-07T03:13:04Z"
         }
       ],
-      "newsCheckedAt": "2026-12-10T02:57:45Z",
-      "newsAttemptedAt": "2026-12-10T02:57:45Z",
+      "newsCheckedAt": "2026-12-11T05:49:58Z",
+      "newsAttemptedAt": "2026-12-11T05:49:58Z",
       "newsStatus": "ok"
     }
   ],
   "bonds": {
     "nominal": {
       "observations": [
-        {
-          "date": "2026-08-06",
-          "yield2": 4.25,
-          "yield10": 4.69
-        },
-        {
-          "date": "2026-08-07",
-          "yield2": 4.19,
-          "yield10": 4.65
-        },
         {
           "date": "2026-08-10",
           "yield2": 4.25,
@@ -5930,21 +6018,13 @@
         }
       ],
       "status": "failed",
-      "attemptedAt": "2026-12-10T02:57:45Z",
+      "attemptedAt": "2026-12-11T05:49:58Z",
       "lastSuccessAt": "2026-12-01T01:55:57Z",
       "frequency": "daily",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
     },
     "real": {
       "observations": [
-        {
-          "date": "2026-08-06",
-          "real10": 2.43
-        },
-        {
-          "date": "2026-08-07",
-          "real10": 2.4
-        },
         {
           "date": "2026-08-10",
           "real10": 2.43
@@ -6255,7 +6335,7 @@
         }
       ],
       "status": "failed",
-      "attemptedAt": "2026-12-10T02:57:45Z",
+      "attemptedAt": "2026-12-11T05:49:58Z",
       "lastSuccessAt": "2026-12-01T01:55:57Z",
       "frequency": "daily",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026"
@@ -6352,8 +6432,8 @@
         }
       ],
       "status": "ok",
-      "attemptedAt": "2026-12-10T02:57:45Z",
-      "lastSuccessAt": "2026-12-10T02:57:45Z",
+      "attemptedAt": "2026-12-11T05:49:58Z",
+      "lastSuccessAt": "2026-12-11T05:49:58Z",
       "frequency": "monthly",
       "sourceUrl": "https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html"
     }
